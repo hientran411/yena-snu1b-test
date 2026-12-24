@@ -1,0 +1,3148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đề Thi Cuối Khóa Tiếng Hàn SNU 1B | Yena Language Center</title>
+  <meta name="description" content="Bài kiểm tra đánh giá cuối khóa Tiếng Hàn 1B (Giáo trình Seoul National University Korean 1B) — Yena Language Center." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #1D2742;
+      --navy-2: #28365A;
+      --navy-soft: #EEF2F9;
+      --mint: #79C6D2;
+      --mint-deep: #2B8A9C;
+      --mint-bg: #EDF8FA;
+      --gold: #E3C763;
+      --gold-bg: #FEF9E7;
+      --coral: #E87584;
+      --coral-bg: #FDF1F3;
+      --bg: #F4F6FA;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --text: #1E293B;
+      --muted: #64748B;
+      --success: #0F9D58;
+      --success-bg: #ECFDF5;
+      --danger: #DC2626;
+      --danger-bg: #FEF2F2;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow: 0 4px 20px rgba(29, 39, 66, 0.06);
+      --shadow-lg: 0 12px 36px rgba(29, 39, 66, 0.10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Be Vietnam Pro', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    .kr {
+      font-family: 'Noto Sans KR', 'Be Vietnam Pro', sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    .hidden { display: none !important; }
+
+    /* Brand 3-dot motif */
+    .yena-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .yena-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .yena-dots .d1 { background: var(--mint); }
+    .yena-dots .d2 { background: var(--gold); }
+    .yena-dots .d3 { background: var(--coral); }
+
+    /* Header */
+    .site-header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+    }
+    .header-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-logo {
+      height: 44px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+    .brand-fallback {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--navy-soft);
+      color: var(--navy);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+
+    /* ==================== LANDING / GATE SCREEN ==================== */
+    .landing-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: start;
+      margin-top: 8px;
+    }
+    @media (max-width: 860px) {
+      .landing-grid { grid-template-columns: 1fr; }
+    }
+
+    .hero-card {
+      background: var(--card);
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .hero-banner {
+      background: linear-gradient(135deg, var(--navy) 0%, #26365E 65%, #2D466E 100%);
+      color: #FFFFFF;
+      padding: 30px 28px 26px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-banner::after {
+      content: '';
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(121, 198, 210, 0.22) 0%, transparent 70%);
+      top: -80px;
+      right: -60px;
+      pointer-events: none;
+    }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--mint);
+      margin-bottom: 10px;
+    }
+    .hero-title {
+      font-size: clamp(24px, 3.2vw, 32px);
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+    .hero-sub {
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 14.5px;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+    .stat-pill strong {
+      display: block;
+      font-size: 19px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .stat-pill span {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .hero-body {
+      padding: 24px 28px 28px;
+    }
+    .section-mini-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .structure-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin-bottom: 18px;
+    }
+    .structure-table th {
+      background: var(--navy-soft);
+      color: var(--navy);
+      text-align: left;
+      padding: 9px 12px;
+      font-weight: 700;
+    }
+    .structure-table th:first-child { border-radius: 8px 0 0 8px; }
+    .structure-table th:last-child { border-radius: 0 8px 8px 0; text-align: right; }
+    .structure-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .structure-table td:last-child { text-align: right; font-weight: 600; color: var(--navy); }
+    .tag-auto {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--mint-bg);
+      color: var(--mint-deep);
+    }
+    .tag-manual {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--gold-bg);
+      color: #9A6700;
+    }
+
+    .note-box {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--mint);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .note-box ul { padding-left: 18px; margin-top: 4px; }
+    .note-box li { margin-bottom: 3px; }
+
+    /* Registration Card */
+    .reg-card {
+      background: var(--card);
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      padding: 26px 24px 28px;
+      position: sticky;
+      top: 20px;
+    }
+    .reg-card h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .reg-card p.reg-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .form-group { margin-bottom: 14px; }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .form-group label .req { color: var(--coral); margin-left: 2px; }
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--text);
+      background: #FFFFFF;
+      transition: border-color 0.18s, box-shadow 0.18s;
+      outline: none;
+    }
+    .form-control:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(29, 39, 66, 0.10);
+    }
+    .form-error {
+      color: var(--danger);
+      font-size: 12px;
+      margin-top: 4px;
+      display: none;
+    }
+    .form-group.invalid .form-control { border-color: var(--danger); }
+    .form-group.invalid .form-error { display: block; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      transition: all 0.18s ease;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(29, 39, 66, 0.22);
+    }
+    .btn-primary:hover { background: var(--navy-2); transform: translateY(-1px); }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-secondary {
+      background: var(--navy-soft);
+      color: var(--navy);
+    }
+    .btn-secondary:hover { background: #E2E8F5; }
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--navy);
+      border: 1.5px solid var(--border-strong);
+    }
+    .btn-outline:hover { border-color: var(--navy); background: var(--navy-soft); }
+    .btn-success {
+      background: var(--success);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(15, 157, 88, 0.22);
+    }
+    .btn-success:hover { background: #0C854A; transform: translateY(-1px); }
+    .btn-block { width: 100%; }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none !important; }
+
+    .resume-box {
+      background: var(--gold-bg);
+      border: 1px solid #F3D97C;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 16px;
+      font-size: 13px;
+    }
+    .resume-box strong { color: #7C5200; display: block; margin-bottom: 4px; }
+    .resume-actions { display: flex; gap: 8px; margin-top: 10px; }
+    .resume-actions .btn { padding: 8px 12px; font-size: 13px; flex: 1; }
+
+    /* ==================== STICKY EXAM BAR ==================== */
+    .exam-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(29, 39, 66, 0.05);
+    }
+    .topbar-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .student-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .student-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .student-meta {
+      min-width: 0;
+    }
+    .student-meta strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--navy);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 190px;
+    }
+    .student-meta span {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .timer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--navy-soft);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 15px;
+      font-variant-numeric: tabular-nums;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1.5px solid transparent;
+    }
+    .timer-pill.warn { background: var(--gold-bg); color: #9A6700; border-color: var(--gold); }
+    .timer-pill.danger { background: var(--coral-bg); color: var(--danger); border-color: var(--coral); animation: pulse 1.2s infinite; }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    .progress-pill {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--mint-deep);
+      background: var(--mint-bg);
+      padding: 7px 12px;
+      border-radius: 999px;
+    }
+    .btn-submit-top {
+      padding: 8px 16px;
+      font-size: 13.5px;
+      border-radius: 10px;
+    }
+
+    .progress-rail {
+      height: 3px;
+      background: var(--border);
+      width: 100%;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--mint), var(--navy));
+      transition: width 0.25s ease;
+    }
+
+    /* Stepper (Strict Sequential — No Free Jumping) */
+    .section-tabs-wrap {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 16px 16px 0;
+    }
+    .section-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scrollbar-width: thin;
+    }
+    .sec-tab {
+      flex: 1 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      color: #94A3B8;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: default;
+      user-select: none;
+      transition: all 0.16s;
+    }
+    .sec-tab.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(29, 39, 66, 0.18);
+    }
+    .sec-tab.completed {
+      background: var(--success-bg);
+      border-color: #A7F3D0;
+      color: var(--success);
+    }
+    .sec-tab .tab-icon {
+      font-size: 13px;
+      line-height: 1;
+    }
+
+    /* ==================== EXAM CARDS & QUESTIONS ==================== */
+    .exam-section {
+      display: none;
+      animation: fadeIn 0.22s ease;
+    }
+    .exam-section.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-header-card {
+      background: linear-gradient(135deg, var(--navy) 0%, #27375F 100%);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .section-header-card h2 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .section-header-card p {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.84);
+    }
+    .section-meta-badge {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .sub-block {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    .sub-block-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .sub-pts {
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--navy-soft);
+      color: var(--navy);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Audio Player */
+    .audio-card {
+      background: linear-gradient(135deg, #F0F9FB 0%, #EEF2F9 100%);
+      border: 1.5px solid #CBE7EE;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .audio-play-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #FFFFFF;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.15s, background 0.15s;
+      box-shadow: 0 4px 12px rgba(29, 39, 66, 0.2);
+    }
+    .audio-play-btn:hover { background: var(--mint-deep); transform: scale(1.04); }
+    .audio-play-btn:disabled { background: #94A3B8; cursor: not-allowed; transform: none; }
+    .audio-main {
+      flex: 1;
+      min-width: 180px;
+    }
+    .audio-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+    .audio-label {
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .audio-plays-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      color: var(--mint-deep);
+      border: 1px solid #CBE7EE;
+    }
+    .audio-plays-badge.exhausted {
+      background: var(--coral-bg);
+      color: var(--danger);
+      border-color: #F5C2C7;
+    }
+    .audio-progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .audio-bar {
+      flex: 1;
+      height: 6px;
+      background: rgba(29, 39, 66, 0.14);
+      border-radius: 999px;
+      overflow: hidden;
+      cursor: default;
+    }
+    .audio-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--navy);
+      border-radius: 999px;
+      transition: width 0.1s linear;
+    }
+    .audio-time {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 74px;
+      text-align: right;
+    }
+    .audio-play-btn.playing {
+      background: var(--mint-deep);
+      cursor: default;
+      animation: pulse 1.4s infinite;
+    }
+    .audio-play-btn.done {
+      background: #94A3B8;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+    .audio-notice-bar {
+      background: var(--coral-bg);
+      border: 1px solid #F5C2C7;
+      color: #9F1239;
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .audio-err-msg {
+      width: 100%;
+      font-size: 12px;
+      color: var(--danger);
+      display: none;
+    }
+    .section-lock-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .q-item {
+      padding: 16px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .q-item:first-of-type { padding-top: 4px; }
+    .q-item:last-of-type { border-bottom: none; padding-bottom: 4px; }
+
+    .q-stem {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+    .q-num {
+      display: inline-block;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 6px;
+      margin-right: 8px;
+      vertical-align: 1px;
+    }
+
+    /* MCQ Options Grid */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    @media (max-width: 600px) {
+      .options-grid { grid-template-columns: 1fr; }
+    }
+    .opt-card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.15s;
+      background: #FFFFFF;
+      user-select: none;
+    }
+    .opt-card:hover { border-color: var(--mint-deep); background: #F8FCFD; }
+    .opt-card input { display: none; }
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--navy-soft);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.15s;
+    }
+    .opt-text { font-size: 15px; color: var(--text); }
+    .opt-card.selected {
+      border-color: var(--navy);
+      background: var(--navy-soft);
+      box-shadow: 0 0 0 1px var(--navy);
+    }
+    .opt-card.selected .opt-letter {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    /* Memo / Note fill-in (Câu 5) */
+    .memo-card {
+      background: #FFFEF7;
+      border: 1.5px solid #EBD78C;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .memo-row {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      border-bottom: 1px solid #EFE2AF;
+    }
+    .memo-row:last-child { border-bottom: none; }
+    @media (max-width: 600px) {
+      .memo-row { grid-template-columns: 1fr; }
+    }
+    .memo-key {
+      background: #FCF5D8;
+      padding: 14px 16px;
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 14.5px;
+      display: flex;
+      align-items: center;
+    }
+    .memo-val {
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 15px;
+    }
+    .inline-input {
+      border: 1.5px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-family: 'Noto Sans KR', 'Be Vietnam Pro', sans-serif;
+      font-size: 15px;
+      color: var(--navy);
+      font-weight: 600;
+      background: #FFFFFF;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .inline-input:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(29, 39, 66, 0.1);
+    }
+    .inline-input.sm { width: 82px; text-align: center; }
+    .inline-input.md { width: 220px; max-width: 100%; }
+    .inline-input.lg { width: 100%; }
+
+    /* O / X True-False rows */
+    .ox-list { display: flex; flex-direction: column; gap: 10px; }
+    .ox-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 14px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      flex-wrap: wrap;
+    }
+    .ox-text { font-size: 15px; flex: 1; min-width: 220px; }
+    .ox-btns { display: inline-flex; gap: 8px; flex-shrink: 0; }
+    .ox-btn {
+      padding: 8px 18px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-strong);
+      background: #FFFFFF;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .ox-btn:hover { border-color: var(--navy); color: var(--navy); }
+    .ox-btn.active-o {
+      background: var(--mint-deep);
+      border-color: var(--mint-deep);
+      color: #FFFFFF;
+    }
+    .ox-btn.active-x {
+      background: var(--coral);
+      border-color: var(--coral);
+      color: #FFFFFF;
+    }
+
+    /* Matching (Câu 7-11) */
+    .match-ref-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 8px;
+      margin-bottom: 16px;
+      background: var(--navy-soft);
+      padding: 12px;
+      border-radius: 12px;
+    }
+    .match-ref-pill {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 13.5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .match-ref-pill b {
+      color: var(--mint-deep);
+      font-size: 14px;
+    }
+    .match-rows { display: flex; flex-direction: column; gap: 10px; }
+    .match-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #FFFFFF;
+      flex-wrap: wrap;
+    }
+    .match-left { font-size: 15.5px; font-weight: 600; color: var(--navy); }
+    .match-select {
+      padding: 9px 12px;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 10px;
+      font-family: 'Noto Sans KR', 'Be Vietnam Pro', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      background: #F8FAFC;
+      min-width: 200px;
+      cursor: pointer;
+    }
+    .match-select:focus { outline: none; border-color: var(--navy); }
+
+    /* Conjugation fill-in (Câu 25-31) */
+    .conj-item {
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 10px;
+      background: #FAFBFD;
+    }
+    .conj-sentence {
+      font-size: 15.5px;
+      margin-bottom: 10px;
+      line-height: 1.65;
+    }
+    .verb-chip {
+      display: inline-block;
+      background: var(--gold-bg);
+      color: #854D0E;
+      border: 1px solid #F3D97C;
+      padding: 1px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 14px;
+      margin: 0 4px;
+    }
+
+    /* Reading Passage Cards */
+    .passage-card {
+      background: #F8FAFC;
+      border: 1.5px solid #D8E2F0;
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: #1E293B;
+    }
+    .passage-card.message-style {
+      background: linear-gradient(180deg, #FFFDF5 0%, #FFFFFF 100%);
+      border-color: #EFE0A6;
+    }
+    .passage-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--navy-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .passage-card p { margin-bottom: 10px; }
+    .passage-card p:last-child { margin-bottom: 0; }
+
+    /* Textareas for Translation / Writing */
+    .essay-textarea {
+      width: 100%;
+      min-height: 82px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 12px;
+      font-family: 'Noto Sans KR', 'Be Vietnam Pro', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text);
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .essay-textarea:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(29, 39, 66, 0.10);
+    }
+    .essay-textarea.tall { min-height: 210px; }
+
+    .writing-reqs {
+      background: var(--navy-soft);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+    }
+    .writing-reqs strong { color: var(--navy); display: block; margin-bottom: 6px; }
+    .writing-reqs ul { padding-left: 18px; }
+    .writing-reqs li { margin-bottom: 4px; }
+
+    .counter-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Speaking preview */
+    .speaking-prompt-card {
+      background: #FAFBFD;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--coral);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+    .speaking-prompt-card h4 {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .speaking-prompt-card ul { padding-left: 18px; }
+    .speaking-prompt-card li { margin-bottom: 8px; font-size: 14.5px; }
+
+    /* Section Bottom Navigation */
+    .section-nav-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ==================== MODAL ==================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.56);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+    .modal-box {
+      background: #FFFFFF;
+      border-radius: 20px;
+      max-width: 460px;
+      width: 100%;
+      padding: 26px 24px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+    }
+    .modal-box h3 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .modal-box p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .modal-summary {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      font-size: 13.5px;
+    }
+    .modal-summary div {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+    }
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    /* ==================== RESULT SCREEN ==================== */
+    .result-card {
+      background: var(--card);
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      margin-top: 10px;
+    }
+    .result-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #253863 100%);
+      color: #FFFFFF;
+      padding: 32px 26px;
+      text-align: center;
+    }
+    .score-ring-wrap {
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 16px;
+      position: relative;
+    }
+    .score-ring-wrap svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .score-ring-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .score-ring-center strong {
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.05;
+    }
+    .score-ring-center span {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .sync-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 14px;
+    }
+    .sync-banner.saving { background: rgba(255,255,255,0.16); color: #FFFFFF; }
+    .sync-banner.ok { background: rgba(15, 157, 88, 0.24); color: #A7F3D0; border: 1px solid rgba(167, 243, 208, 0.35); }
+    .sync-banner.demo { background: rgba(227, 199, 99, 0.22); color: #FDE68A; border: 1px solid rgba(253, 230, 138, 0.35); }
+    .sync-banner.err { background: rgba(220, 38, 38, 0.25); color: #FECACA; border: 1px solid rgba(254, 202, 202, 0.4); }
+
+    .result-body { padding: 26px 24px 30px; }
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 760px) {
+      .breakdown-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .bd-card {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+    }
+    .bd-card span { display: block; font-size: 12px; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+    .bd-card strong { font-size: 20px; font-weight: 800; color: var(--navy); }
+    .bd-card.pending strong { font-size: 14px; color: #9A6700; }
+
+    .review-list {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-top: 14px;
+    }
+    .review-row {
+      display: grid;
+      grid-template-columns: 90px 1fr 1fr 74px;
+      gap: 10px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13.5px;
+      align-items: center;
+    }
+    .review-row:last-child { border-bottom: none; }
+    .review-row.head { background: var(--navy-soft); font-weight: 700; color: var(--navy); }
+    .review-row.is-ok { background: #F7FDF9; }
+    .review-row.is-wrong { background: #FFF8F8; }
+    @media (max-width: 640px) {
+      .review-row { grid-template-columns: 72px 1fr 60px; }
+      .review-row .rev-key { grid-column: 2 / 4; font-size: 12.5px; color: var(--muted); }
+    }
+    .badge-ok { color: var(--success); font-weight: 800; text-align: right; }
+    .badge-no { color: var(--danger); font-weight: 800; text-align: right; }
+
+    .result-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 24px;
+    }
+
+    @media print {
+      .exam-topbar, .section-tabs-wrap, .result-actions, .site-header .header-badge { display: none !important; }
+      body { background: #FFFFFF; }
+      .result-card { box-shadow: none; border: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-wrap">
+        <img
+          src="assets/yena-logo.png"
+          alt="Yena Language Center"
+          class="brand-logo"
+          onerror="this.style.display='none'; document.getElementById('brandFallback').style.display='inline-flex';"
+        />
+        <span id="brandFallback" class="brand-fallback">
+          YENA LANGUAGE CENTER
+          <span class="yena-dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></span>
+        </span>
+      </div>
+      <div class="header-badge">
+        <span class="yena-dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></span>
+        SNU Korean 1B — Đề Thi Cuối Khóa
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== STICKY EXAM TOPBAR ==================== -->
+  <div id="examTopbar" class="exam-topbar hidden">
+    <div class="topbar-inner">
+      <div class="student-chip">
+        <div id="topAvatar" class="student-avatar">Y</div>
+        <div class="student-meta">
+          <strong id="topStudentName">Học viên</strong>
+          <span id="topStudentSub">SĐT</span>
+        </div>
+      </div>
+      <div class="topbar-controls">
+        <div id="timerPill" class="timer-pill" title="Thời gian còn lại">
+          <span>⏱</span><span id="timerDisplay">70:00</span>
+        </div>
+        <div id="progressPill" class="progress-pill">0 / 43 câu</div>
+        <button type="button" id="btnSubmitTop" class="btn btn-success btn-submit-top hidden" onclick="openSubmitModal()">Nộp bài</button>
+      </div>
+    </div>
+    <div class="progress-rail"><div id="progressFill" class="progress-fill"></div></div>
+  </div>
+
+  <!-- ==================== SEQUENTIAL STEPPER (DURING EXAM) ==================== -->
+  <div id="sectionTabsWrap" class="section-tabs-wrap hidden">
+    <div class="section-tabs" id="sectionTabs" aria-label="Tiến trình làm bài tuần tự">
+      <div class="sec-tab active" data-sec="0"><span class="tab-icon">●</span>1. Nghe hiểu (20đ)</div>
+      <div class="sec-tab" data-sec="1"><span class="tab-icon">🔒</span>2. Từ vựng &amp; NP (25đ)</div>
+      <div class="sec-tab" data-sec="2"><span class="tab-icon">🔒</span>3. Đọc hiểu (20đ)</div>
+      <div class="sec-tab" data-sec="3"><span class="tab-icon">🔒</span>4. Dịch 2 chiều (15đ)</div>
+      <div class="sec-tab" data-sec="4"><span class="tab-icon">🔒</span>5. Viết (10đ)</div>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- ==================== SCREEN 1: LANDING & REGISTRATION ==================== -->
+    <section id="screenLanding">
+      <div class="landing-grid">
+        <div class="hero-card">
+          <div class="hero-banner">
+            <div class="hero-kicker">
+              <span>Yena Language Center</span>
+              <span>•</span>
+              <span>Bản chính thức</span>
+            </div>
+            <h1 class="hero-title">Đề Thi Cuối Khóa Tiếng Hàn 1B</h1>
+            <p class="hero-sub">Giáo trình: Seoul National University Korean 1B (Bài 9 – Bài 16). Hệ thống chấm điểm tự động ngay lập tức và chuyển bài tự luận cho giáo viên đánh giá.</p>
+            <div class="hero-stats">
+              <div class="stat-pill"><strong>70 phút</strong><span>Thời gian thi online</span></div>
+              <div class="stat-pill"><strong>90 điểm</strong><span>(+10đ Nói tại lớp)</span></div>
+              <div class="stat-pill"><strong>5 phần thi</strong><span>Làm tuần tự từ I → V</span></div>
+            </div>
+          </div>
+
+          <div class="hero-body">
+            <div class="section-mini-title">
+              <span class="yena-dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></span>
+              Cấu trúc bài thi chi tiết
+            </div>
+
+            <table class="structure-table">
+              <thead>
+                <tr>
+                  <th>Phần thi (làm theo thứ tự)</th>
+                  <th>Thời gian</th>
+                  <th>Hình thức chấm</th>
+                  <th>Điểm tối đa</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>I. Nghe hiểu</strong> <span class="kr">(듣기)</span></td>
+                  <td>15 phút</td>
+                  <td><span class="tag-auto">Chấm tự động</span></td>
+                  <td>20 điểm</td>
+                </tr>
+                <tr>
+                  <td><strong>II. Từ vựng &amp; Ngữ pháp</strong> <span class="kr">(어휘·문법)</span></td>
+                  <td>15 phút</td>
+                  <td><span class="tag-auto">Chấm tự động</span></td>
+                  <td>25 điểm</td>
+                </tr>
+                <tr>
+                  <td><strong>III. Đọc hiểu</strong> <span class="kr">(읽기)</span></td>
+                  <td>15 phút</td>
+                  <td><span class="tag-auto">12đ tự động</span> <span class="tag-manual">8đ GV</span></td>
+                  <td>20 điểm</td>
+                </tr>
+                <tr>
+                  <td><strong>IV. Dịch thuật 2 chiều</strong> <span class="kr">(번역)</span></td>
+                  <td>10 phút</td>
+                  <td><span class="tag-manual">GV chấm</span></td>
+                  <td>15 điểm</td>
+                </tr>
+                <tr>
+                  <td><strong>V. Viết</strong> <span class="kr">(쓰기)</span></td>
+                  <td>15 phút</td>
+                  <td><span class="tag-manual">GV chấm</span></td>
+                  <td>10 điểm</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="note-box">
+              <strong style="color: var(--navy);">Quy chế làm bài thi bắt buộc:</strong>
+              <ul>
+                <li><strong>Nghe đúng 1 lượt duy nhất:</strong> Mỗi file nghe đã đọc sẵn hội thoại <strong>2 lần</strong>, vì vậy bạn chỉ được bấm phát <strong>1 lần duy nhất</strong> cho mỗi file (không thể tua hay nghe lại).</li>
+                <li><strong>Làm tuần tự từng phần:</strong> Hoàn thành lần lượt theo đúng thứ tự <strong>Nghe → Từ vựng &amp; Ngữ pháp → Đọc hiểu → Dịch → Viết</strong>. Sau khi chuyển sang phần tiếp theo sẽ <strong>không thể quay lại</strong> phần trước.</li>
+                <li><strong>Phần thi Nói (10 điểm)</strong> sẽ được giáo viên kiểm tra trực tiếp tại lớp để tổng hợp thang điểm 100.</li>
+                <li>Chuẩn bị sẵn tai nghe/loa và bàn phím tiếng Hàn (Hangul) trước khi bấm bắt đầu.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Registration Form Card -->
+        <div class="reg-card">
+          <h2>Thông tin học viên</h2>
+          <p class="reg-desc">Vui lòng điền chính xác họ tên và số điện thoại để trung tâm lưu điểm và trả kết quả.</p>
+
+          <div id="resumeBox" class="resume-box hidden">
+            <strong>Phát hiện bài thi đang làm dở!</strong>
+            <span id="resumeInfo">Bạn có thể tiếp tục làm từ vị trí đã lưu.</span>
+            <div class="resume-actions">
+              <button type="button" class="btn btn-primary" onclick="resumeSavedExam()">Tiếp tục bài làm</button>
+              <button type="button" class="btn btn-outline" onclick="clearSavedAndReset()">Làm mới</button>
+            </div>
+          </div>
+
+          <form id="regForm" novalidate>
+            <div class="form-group" id="fgName">
+              <label for="inpName">Họ và tên học viên <span class="req">*</span></label>
+              <input id="inpName" type="text" class="form-control" placeholder="Ví dụ: Nguyễn Minh Anh" autocomplete="name" required />
+              <div class="form-error">Vui lòng nhập họ và tên đầy đủ.</div>
+            </div>
+
+            <div class="form-group" id="fgPhone">
+              <label for="inpPhone">Số điện thoại (Zalo) <span class="req">*</span></label>
+              <input id="inpPhone" type="tel" class="form-control" placeholder="Ví dụ: 0912345678" autocomplete="tel" required />
+              <div class="form-error">Vui lòng nhập số điện thoại hợp lệ (9–11 chữ số).</div>
+            </div>
+
+            <div class="form-group">
+              <label for="inpClass">Lớp / Mã học viên</label>
+              <input id="inpClass" type="text" class="form-control" placeholder="Ví dụ: SNU1B-K12 (không bắt buộc)" />
+            </div>
+
+            <div class="form-group">
+              <label for="inpEmail">Email nhận kết quả</label>
+              <input id="inpEmail" type="email" class="form-control" placeholder="Ví dụ: minhanh@gmail.com (không bắt buộc)" autocomplete="email" />
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" style="margin-top: 6px;">
+              Bắt đầu làm bài thi ngay →
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 2: EXAM ==================== -->
+    <form id="screenExam" class="hidden" novalidate>
+
+      <!-- ========== PHẦN I: NGHE HIỂU (20 ĐIỂM) ========== -->
+      <section class="exam-section active" data-sec="0">
+        <div class="section-header-card">
+          <div>
+            <h2>PHẦN I: NGHE HIỂU <span class="kr">(듣기)</span></h2>
+            <p>Mỗi file nghe đã đọc sẵn hội thoại 2 lần. Chỉ được bấm nghe <strong>duy nhất 1 lần</strong> và không thể nghe lại.</p>
+          </div>
+          <div class="section-meta-badge">15 Phút &nbsp;|&nbsp; 20 Điểm</div>
+        </div>
+
+        <div class="audio-notice-bar">
+          <span>⚠</span>
+          <span>Lưu ý: Kiểm tra âm lượng trước khi bấm phát. Mỗi file nghe chỉ phát <strong>1 lần duy nhất</strong> (đã gồm 2 lần đọc hội thoại), không thể tua hoặc bấm nghe lại.</span>
+        </div>
+
+        <!-- Phần I.A -->
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>A. Nghe hội thoại ngắn và chọn đáp án đúng</span>
+            <span class="sub-pts">10 điểm — Mỗi câu 2.5 điểm</span>
+          </div>
+
+          <!-- Câu 1 -->
+          <div class="q-item">
+            <div class="audio-card" data-track="track1">
+              <button type="button" class="audio-play-btn" onclick="playAudioOnce('track1')" aria-label="Phát audio Câu 1">▶</button>
+              <div class="audio-main">
+                <div class="audio-top-row">
+                  <span class="audio-label">🎧 File nghe: Mở đầu &amp; Câu 1</span>
+                  <span class="audio-plays-badge" id="plays-track1">Chưa nghe (0/1 lượt)</span>
+                </div>
+                <div class="audio-progress-wrap">
+                  <div class="audio-bar"><div class="audio-bar-fill" id="bar-track1"></div></div>
+                  <span class="audio-time" id="time-track1">0:00 / 0:47</span>
+                </div>
+              </div>
+              <div class="audio-err-msg" id="err-track1">Không tải được file nghe. Vui lòng kiểm tra đường dẫn thư mục audio/ hoặc kết nối mạng.</div>
+            </div>
+            <div class="q-stem"><span class="q-num">Câu 1</span><span class="kr">여자 친구의 할아버지는 연세가 어떻게 되세요?</span></div>
+            <div class="options-grid" data-q="q1">
+              <label class="opt-card"><input type="radio" name="q1" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">66살</span></label>
+              <label class="opt-card"><input type="radio" name="q1" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">67살</span></label>
+              <label class="opt-card"><input type="radio" name="q1" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">76살</span></label>
+              <label class="opt-card"><input type="radio" name="q1" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">77살</span></label>
+            </div>
+          </div>
+
+          <!-- Câu 2 -->
+          <div class="q-item">
+            <div class="audio-card" data-track="track2">
+              <button type="button" class="audio-play-btn" onclick="playAudioOnce('track2')" aria-label="Phát audio Câu 2">▶</button>
+              <div class="audio-main">
+                <div class="audio-top-row">
+                  <span class="audio-label">🎧 File nghe: Câu 2</span>
+                  <span class="audio-plays-badge" id="plays-track2">Chưa nghe (0/1 lượt)</span>
+                </div>
+                <div class="audio-progress-wrap">
+                  <div class="audio-bar"><div class="audio-bar-fill" id="bar-track2"></div></div>
+                  <span class="audio-time" id="time-track2">0:00 / 0:23</span>
+                </div>
+              </div>
+              <div class="audio-err-msg" id="err-track2">Không tải được file nghe. Vui lòng kiểm tra đường dẫn file audio.</div>
+            </div>
+            <div class="q-stem"><span class="q-num">Câu 2</span><span class="kr">남자는 어제 왜 학교에 못 갔어요?</span></div>
+            <div class="options-grid" data-q="q2">
+              <label class="opt-card"><input type="radio" name="q2" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">숙제가 많아서</span></label>
+              <label class="opt-card"><input type="radio" name="q2" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">감기에 걸려서</span></label>
+              <label class="opt-card"><input type="radio" name="q2" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">가족을 만나서</span></label>
+              <label class="opt-card"><input type="radio" name="q2" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">여행을 가서</span></label>
+            </div>
+          </div>
+
+          <!-- Câu 3 -->
+          <div class="q-item">
+            <div class="audio-card" data-track="track3">
+              <button type="button" class="audio-play-btn" onclick="playAudioOnce('track3')" aria-label="Phát audio Câu 3">▶</button>
+              <div class="audio-main">
+                <div class="audio-top-row">
+                  <span class="audio-label">🎧 File nghe: Câu 3</span>
+                  <span class="audio-plays-badge" id="plays-track3">Chưa nghe (0/1 lượt)</span>
+                </div>
+                <div class="audio-progress-wrap">
+                  <div class="audio-bar"><div class="audio-bar-fill" id="bar-track3"></div></div>
+                  <span class="audio-time" id="time-track3">0:00 / 0:23</span>
+                </div>
+              </div>
+              <div class="audio-err-msg" id="err-track3">Không tải được file nghe. Vui lòng kiểm tra đường dẫn file audio.</div>
+            </div>
+            <div class="q-stem"><span class="q-num">Câu 3</span><span class="kr">남자는 무엇을 타고 서울역에 가라고 했어요?</span></div>
+            <div class="options-grid" data-q="q3">
+              <label class="opt-card"><input type="radio" name="q3" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">지하철</span></label>
+              <label class="opt-card"><input type="radio" name="q3" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">택시</span></label>
+              <label class="opt-card"><input type="radio" name="q3" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">기차</span></label>
+              <label class="opt-card"><input type="radio" name="q3" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">버스</span></label>
+            </div>
+          </div>
+
+          <!-- Câu 4 -->
+          <div class="q-item">
+            <div class="audio-card" data-track="track4">
+              <button type="button" class="audio-play-btn" onclick="playAudioOnce('track4')" aria-label="Phát audio Câu 4">▶</button>
+              <div class="audio-main">
+                <div class="audio-top-row">
+                  <span class="audio-label">🎧 File nghe: Câu 4</span>
+                  <span class="audio-plays-badge" id="plays-track4">Chưa nghe (0/1 lượt)</span>
+                </div>
+                <div class="audio-progress-wrap">
+                  <div class="audio-bar"><div class="audio-bar-fill" id="bar-track4"></div></div>
+                  <span class="audio-time" id="time-track4">0:00 / 0:22</span>
+                </div>
+              </div>
+              <div class="audio-err-msg" id="err-track4">Không tải được file nghe. Vui lòng kiểm tra đường dẫn file audio.</div>
+            </div>
+            <div class="q-stem"><span class="q-num">Câu 4</span><span class="kr">여자는 왜 파란색 셔츠를 안 사요?</span></div>
+            <div class="options-grid" data-q="q4">
+              <label class="opt-card"><input type="radio" name="q4" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">너무 비싸서</span></label>
+              <label class="opt-card"><input type="radio" name="q4" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">색깔이 안 예뻐서</span></label>
+              <label class="opt-card"><input type="radio" name="q4" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">좀 커서</span></label>
+              <label class="opt-card"><input type="radio" name="q4" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">좀 짧아서</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phần I.B -->
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>B. Nghe hội thoại dài và điền thông tin / chọn Đúng – Sai</span>
+            <span class="sub-pts">10 điểm</span>
+          </div>
+
+          <div class="audio-card" data-track="track56">
+            <button type="button" class="audio-play-btn" onclick="playAudioOnce('track56')" aria-label="Phát audio Câu 5 và 6">▶</button>
+            <div class="audio-main">
+              <div class="audio-top-row">
+                <span class="audio-label">🎧 File nghe: Hội thoại dài (Câu 5 &amp; Câu 6)</span>
+                <span class="audio-plays-badge" id="plays-track56">Chưa nghe (0/1 lượt)</span>
+              </div>
+              <div class="audio-progress-wrap">
+                <div class="audio-bar"><div class="audio-bar-fill" id="bar-track56"></div></div>
+                <span class="audio-time" id="time-track56">0:00 / 1:05</span>
+              </div>
+            </div>
+            <div class="audio-err-msg" id="err-track56">Không tải được file nghe. Vui lòng kiểm tra đường dẫn file audio.</div>
+          </div>
+
+          <!-- Câu 5 -->
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 5</span>Nghe và điền thông tin còn thiếu vào giấy ghi chú <span style="font-weight:500; color:var(--muted);">(4 điểm – Mỗi mục 2 điểm)</span></div>
+            <div class="memo-card">
+              <div class="memo-row">
+                <div class="memo-key kr">모임 시간</div>
+                <div class="memo-val kr">
+                  <span>오늘 저녁</span>
+                  <input type="text" class="inline-input sm" name="q5_hour" placeholder="giờ" aria-label="Giờ gặp mặt" />
+                  <span>시</span>
+                  <input type="text" class="inline-input sm" name="q5_min" placeholder="phút" aria-label="Phút gặp mặt" />
+                  <span>분쯤</span>
+                </div>
+              </div>
+              <div class="memo-row">
+                <div class="memo-key kr">샤오밍 씨가 사 갈 것</div>
+                <div class="memo-val">
+                  <input type="text" class="inline-input md" name="q5_item" placeholder="Nhập bằng tiếng Hàn..." aria-label="Đồ Xiaoming sẽ mua" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Câu 6 -->
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 6</span>Đánh dấu <strong>O (Đúng)</strong> hoặc <strong>X (Sai)</strong> với nội dung đoạn nghe <span style="font-weight:500; color:var(--muted);">(6 điểm – Mỗi ý 2 điểm)</span></div>
+            <div class="ox-list">
+              <div class="ox-row" data-ox="q6_1">
+                <span class="ox-text kr">1. 나나 씨가 샤오밍 씨한테 전화했어요.</span>
+                <div class="ox-btns">
+                  <button type="button" class="ox-btn" data-val="O" onclick="selectOX('q6_1','O')">O (Đúng)</button>
+                  <button type="button" class="ox-btn" data-val="X" onclick="selectOX('q6_1','X')">X (Sai)</button>
+                </div>
+              </div>
+              <div class="ox-row" data-ox="q6_2">
+                <span class="ox-text kr">2. 두 사람은 식당에서 생일 파티를 할 거예요.</span>
+                <div class="ox-btns">
+                  <button type="button" class="ox-btn" data-val="O" onclick="selectOX('q6_2','O')">O (Đúng)</button>
+                  <button type="button" class="ox-btn" data-val="X" onclick="selectOX('q6_2','X')">X (Sai)</button>
+                </div>
+              </div>
+              <div class="ox-row" data-ox="q6_3">
+                <span class="ox-text kr">3. 나나 씨는 바빠서 케이크를 못 샀어요.</span>
+                <div class="ox-btns">
+                  <button type="button" class="ox-btn" data-val="O" onclick="selectOX('q6_3','O')">O (Đúng)</button>
+                  <button type="button" class="ox-btn" data-val="X" onclick="selectOX('q6_3','X')">X (Sai)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-nav-footer">
+          <span class="section-lock-note">🔒 Hoàn thành Phần I trước khi chuyển sang Phần II</span>
+          <button type="button" class="btn btn-primary" onclick="openNextSectionModal(1)">Hoàn thành Phần I &amp; sang Phần II →</button>
+        </div>
+      </section>
+
+      <!-- ========== PHẦN II: TỪ VỰNG & NGỮ PHÁP (25 ĐIỂM) ========== -->
+      <section class="exam-section" data-sec="1">
+        <div class="section-header-card">
+          <div>
+            <h2>PHẦN II: TỪ VỰNG &amp; NGỮ PHÁP <span class="kr">(어휘 및 문법)</span></h2>
+            <p>Hoàn thành các bài nối từ, trắc nghiệm từ vựng, trắc nghiệm ngữ pháp và chia động/tính từ.</p>
+          </div>
+          <div class="section-meta-badge">15 Phút &nbsp;|&nbsp; 25 Điểm</div>
+        </div>
+
+        <!-- II.A.1 Nối từ -->
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>A.1. Nối từ ở cột A với nghĩa hoặc động từ đi kèm phù hợp ở cột B</span>
+            <span class="sub-pts">5 điểm — Mỗi câu 1 điểm</span>
+          </div>
+
+          <div class="match-ref-grid kr">
+            <div class="match-ref-pill"><b>a.</b> 신다</div>
+            <div class="match-ref-pill"><b>b.</b> 쓰다</div>
+            <div class="match-ref-pill"><b>c.</b> 나이 (높임말)</div>
+            <div class="match-ref-pill"><b>d.</b> 예매하다</div>
+            <div class="match-ref-pill"><b>e.</b> 나다</div>
+          </div>
+
+          <div class="match-rows">
+            <div class="match-row">
+              <span class="match-left"><span class="q-num">Câu 7</span><span class="kr">연세</span></span>
+              <select class="match-select" name="q7" aria-label="Câu 7">
+                <option value="">-- Chọn đáp án cột B --</option>
+                <option value="a">a. 신다</option>
+                <option value="b">b. 쓰다</option>
+                <option value="c">c. 나이 (높임말)</option>
+                <option value="d">d. 예매하다</option>
+                <option value="e">e. 나다</option>
+              </select>
+            </div>
+            <div class="match-row">
+              <span class="match-left"><span class="q-num">Câu 8</span><span class="kr">구두</span></span>
+              <select class="match-select" name="q8" aria-label="Câu 8">
+                <option value="">-- Chọn đáp án cột B --</option>
+                <option value="a">a. 신다</option>
+                <option value="b">b. 쓰다</option>
+                <option value="c">c. 나이 (높임말)</option>
+                <option value="d">d. 예매하다</option>
+                <option value="e">e. 나다</option>
+              </select>
+            </div>
+            <div class="match-row">
+              <span class="match-left"><span class="q-num">Câu 9</span><span class="kr">모자</span></span>
+              <select class="match-select" name="q9" aria-label="Câu 9">
+                <option value="">-- Chọn đáp án cột B --</option>
+                <option value="a">a. 신다</option>
+                <option value="b">b. 쓰다</option>
+                <option value="c">c. 나이 (높임말)</option>
+                <option value="d">d. 예매하다</option>
+                <option value="e">e. 나다</option>
+              </select>
+            </div>
+            <div class="match-row">
+              <span class="match-left"><span class="q-num">Câu 10</span><span class="kr">비행기 표</span></span>
+              <select class="match-select" name="q10" aria-label="Câu 10">
+                <option value="">-- Chọn đáp án cột B --</option>
+                <option value="a">a. 신다</option>
+                <option value="b">b. 쓰다</option>
+                <option value="c">c. 나이 (높임말)</option>
+                <option value="d">d. 예매하다</option>
+                <option value="e">e. 나다</option>
+              </select>
+            </div>
+            <div class="match-row">
+              <span class="match-left"><span class="q-num">Câu 11</span><span class="kr">콧물</span></span>
+              <select class="match-select" name="q11" aria-label="Câu 11">
+                <option value="">-- Chọn đáp án cột B --</option>
+                <option value="a">a. 신다</option>
+                <option value="b">b. 쓰다</option>
+                <option value="c">c. 나이 (높임말)</option>
+                <option value="d">d. 예매하다</option>
+                <option value="e">e. 나다</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- II.A.2 Trắc nghiệm từ vựng -->
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>A.2. Chọn từ vựng đúng nhất điền vào chỗ trống</span>
+            <span class="sub-pts">5 điểm — Mỗi câu 1 điểm</span>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 12</span><span class="kr">우리 할머니께서는 지금 거실에서 _______________.</span></div>
+            <div class="options-grid" data-q="q12">
+              <label class="opt-card"><input type="radio" name="q12" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">계세요</span></label>
+              <label class="opt-card"><input type="radio" name="q12" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">드세요</span></label>
+              <label class="opt-card"><input type="radio" name="q12" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">주무세요</span></label>
+              <label class="opt-card"><input type="radio" name="q12" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">있으세요</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 13</span><span class="kr">감기에 걸리면 찬물을 마시지 말고 따뜻한 물을 마시고 _______________ 쉬세요.</span></div>
+            <div class="options-grid" data-q="q13">
+              <label class="opt-card"><input type="radio" name="q13" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">빨리</span></label>
+              <label class="opt-card"><input type="radio" name="q13" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">푹</span></label>
+              <label class="opt-card"><input type="radio" name="q13" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">일찍</span></label>
+              <label class="opt-card"><input type="radio" name="q13" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">조금</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 14</span><span class="kr">버스를 타고 가다가 시청역에서 지하철로 _______________.</span></div>
+            <div class="options-grid" data-q="q14">
+              <label class="opt-card"><input type="radio" name="q14" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">내려요</span></label>
+              <label class="opt-card"><input type="radio" name="q14" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">타요</span></label>
+              <label class="opt-card"><input type="radio" name="q14" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">기다려요</span></label>
+              <label class="opt-card"><input type="radio" name="q14" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">갈아타요</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 15</span><span class="kr">다음 주에 외국으로 여행을 갈 거예요. 그래서 오늘 은행에서 _______________.</span></div>
+            <div class="options-grid" data-q="q15">
+              <label class="opt-card"><input type="radio" name="q15" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">돈을 바꿀 거예요</span></label>
+              <label class="opt-card"><input type="radio" name="q15" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">여권을 만들 거예요</span></label>
+              <label class="opt-card"><input type="radio" name="q15" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">호텔을 예약할 거예요</span></label>
+              <label class="opt-card"><input type="radio" name="q15" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">출발할 거예요</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 16</span><span class="kr">시험이 있어서 오늘 밤 _______________ 공부해야 돼요.</span></div>
+            <div class="options-grid" data-q="q16">
+              <label class="opt-card"><input type="radio" name="q16" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">천천히</span></label>
+              <label class="opt-card"><input type="radio" name="q16" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">늦게</span></label>
+              <label class="opt-card"><input type="radio" name="q16" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">열심히</span></label>
+              <label class="opt-card"><input type="radio" name="q16" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">조용히</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- II.B.1 Trắc nghiệm ngữ pháp -->
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>B.1. Kiểm tra ngữ pháp — Chọn đáp án đúng nhất điền vào chỗ trống</span>
+            <span class="sub-pts">8 điểm — Mỗi câu 1 điểm</span>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 17</span><span class="kr">선생님_______________ 지금 교실에 계십니다.</span></div>
+            <div class="options-grid" data-q="q17">
+              <label class="opt-card"><input type="radio" name="q17" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">이</span></label>
+              <label class="opt-card"><input type="radio" name="q17" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">한테</span></label>
+              <label class="opt-card"><input type="radio" name="q17" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">께서</span></label>
+              <label class="opt-card"><input type="radio" name="q17" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">께</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 18</span><span class="kr">박물관 안에서 사진을 _______________.</span></div>
+            <div class="options-grid" data-q="q18">
+              <label class="opt-card"><input type="radio" name="q18" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">찍으세요</span></label>
+              <label class="opt-card"><input type="radio" name="q18" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">찍지 마세요</span></label>
+              <label class="opt-card"><input type="radio" name="q18" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">찍어야 돼요</span></label>
+              <label class="opt-card"><input type="radio" name="q18" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">찍고 있어요</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 19</span><span class="kr">여보세요? 아까 전화를 왜 안 받았어요? – 미안해요. _______________ 못 받았어요.</span></div>
+            <div class="options-grid" data-q="q19">
+              <label class="opt-card"><input type="radio" name="q19" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">운전해서</span></label>
+              <label class="opt-card"><input type="radio" name="q19" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">운전하고 있어서</span></label>
+              <label class="opt-card"><input type="radio" name="q19" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">운전하려고 해서</span></label>
+              <label class="opt-card"><input type="radio" name="q19" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">운전하면서</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 20</span><span class="kr">내일은 친구 생일이에요. 그래서 친구_______________ 예쁜 스커트를 선물할 거예요.</span></div>
+            <div class="options-grid" data-q="q20">
+              <label class="opt-card"><input type="radio" name="q20" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">께</span></label>
+              <label class="opt-card"><input type="radio" name="q20" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">에서</span></label>
+              <label class="opt-card"><input type="radio" name="q20" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">한테</span></label>
+              <label class="opt-card"><input type="radio" name="q20" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">에게서</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 21</span><span class="kr">오늘 머리가 너무 _______________ 학교에 못 가요.</span></div>
+            <div class="options-grid" data-q="q21">
+              <label class="opt-card"><input type="radio" name="q21" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">아파서</span></label>
+              <label class="opt-card"><input type="radio" name="q21" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">아프어서</span></label>
+              <label class="opt-card"><input type="radio" name="q21" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">아파요</span></label>
+              <label class="opt-card"><input type="radio" name="q21" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">아프고</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 22</span><span class="kr">저기 키가 _______________ 남자가 제 남동생이에요.</span></div>
+            <div class="options-grid" data-q="q22">
+              <label class="opt-card"><input type="radio" name="q22" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">크는</span></label>
+              <label class="opt-card"><input type="radio" name="q22" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">큰</span></label>
+              <label class="opt-card"><input type="radio" name="q22" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">크은</span></label>
+              <label class="opt-card"><input type="radio" name="q22" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">클</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 23</span><span class="kr">한국에 여행을 가면 무엇을 제일 _______________?</span></div>
+            <div class="options-grid" data-q="q23">
+              <label class="opt-card"><input type="radio" name="q23" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">먹고 싶어요</span></label>
+              <label class="opt-card"><input type="radio" name="q23" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">먹고 싶어 해요</span></label>
+              <label class="opt-card"><input type="radio" name="q23" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">먹으려고 해요</span></label>
+              <label class="opt-card"><input type="radio" name="q23" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">먹을 거예요</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 24</span><span class="kr">지하철을 _______________ 15분쯤 걸려요.</span></div>
+            <div class="options-grid" data-q="q24">
+              <label class="opt-card"><input type="radio" name="q24" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">타서</span></label>
+              <label class="opt-card"><input type="radio" name="q24" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">타면</span></label>
+              <label class="opt-card"><input type="radio" name="q24" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">타고</span></label>
+              <label class="opt-card"><input type="radio" name="q24" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">타러</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- II.B.2 Chia động từ / tính từ -->
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>B.2. Chia động từ / tính từ trong ngoặc theo ngữ pháp phù hợp</span>
+            <span class="sub-pts">7 điểm — Mỗi câu 1 điểm</span>
+          </div>
+
+          <div class="conj-item">
+            <div class="conj-sentence"><span class="q-num">Câu 25</span><span class="kr">내일 시험이 있어서 오늘 밤에 <span class="verb-chip">공부하다</span> _________________________.</span></div>
+            <input type="text" class="inline-input lg" name="q25" placeholder="Nhập dạng đã chia bằng tiếng Hàn..." />
+          </div>
+          <div class="conj-item">
+            <div class="conj-sentence"><span class="q-num">Câu 26</span><span class="kr">이번 방학에 고향에 <span class="verb-chip">돌아가다</span> _________________________.</span></div>
+            <input type="text" class="inline-input lg" name="q26" placeholder="Nhập dạng đã chia bằng tiếng Hàn..." />
+          </div>
+          <div class="conj-item">
+            <div class="conj-sentence"><span class="q-num">Câu 27</span><span class="kr">짐이 너무 무거워요. 좀 <span class="verb-chip">도와주다</span> _________________________.</span></div>
+            <input type="text" class="inline-input lg" name="q27" placeholder="Nhập dạng đã chia bằng tiếng Hàn..." />
+          </div>
+          <div class="conj-item">
+            <div class="conj-sentence"><span class="q-num">Câu 28</span><span class="kr">저는 <span class="verb-chip">길다</span> _______________ 치마보다 짧은 치마를 좋아해요.</span></div>
+            <input type="text" class="inline-input lg" name="q28" placeholder="Nhập dạng đã chia bằng tiếng Hàn..." />
+          </div>
+          <div class="conj-item">
+            <div class="conj-sentence"><span class="q-num">Câu 29</span><span class="kr">제가 요즘 <span class="verb-chip">읽다</span> _______________ 책이 아주 재미있어요.</span></div>
+            <input type="text" class="inline-input lg" name="q29" placeholder="Nhập dạng đã chia bằng tiếng Hàn..." />
+          </div>
+          <div class="conj-item">
+            <div class="conj-sentence"><span class="q-num">Câu 30</span><span class="kr">지금 친구를 <span class="verb-chip">만나다</span> _______________ 카페에 가고 있어요.</span></div>
+            <input type="text" class="inline-input lg" name="q30" placeholder="Nhập dạng đã chia bằng tiếng Hàn..." />
+          </div>
+          <div class="conj-item">
+            <div class="conj-sentence"><span class="q-num">Câu 31</span><span class="kr">저는 보통 음악을 <span class="verb-chip">듣다</span> _______________ 숙제를 해요.</span></div>
+            <input type="text" class="inline-input lg" name="q31" placeholder="Nhập dạng đã chia bằng tiếng Hàn..." />
+          </div>
+        </div>
+
+        <div class="section-nav-footer">
+          <span class="section-lock-note">🔒 Không thể quay lại phần trước sau khi chuyển</span>
+          <button type="button" class="btn btn-primary" onclick="openNextSectionModal(2)">Hoàn thành Phần II &amp; sang Phần III →</button>
+        </div>
+      </section>
+
+      <!-- ========== PHẦN III: ĐỌC HIỂU (20 ĐIỂM) ========== -->
+      <section class="exam-section" data-sec="2">
+        <div class="section-header-card">
+          <div>
+            <h2>PHẦN III: ĐỌC HIỂU <span class="kr">(읽기)</span></h2>
+            <p>Đọc kỹ 2 bài đọc và trả lời các câu hỏi Đúng/Sai, trắc nghiệm và trả lời ngắn bằng tiếng Hàn.</p>
+          </div>
+          <div class="section-meta-badge">15 Phút &nbsp;|&nbsp; 20 Điểm</div>
+        </div>
+
+        <!-- Bài đọc 1 -->
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>Bài đọc 1 — Đọc đoạn tin nhắn sau và trả lời câu hỏi</span>
+            <span class="sub-pts">10 điểm</span>
+          </div>
+
+          <div class="passage-card message-style kr">
+            <div class="passage-badge">💬 Tin nhắn từ 유진 gửi 켈리</div>
+            <p>켈리 씨, 안녕하세요? 유진이에요.</p>
+            <p>다음 주 토요일은 우리 언니의 생일이에요. 그래서 토요일 오후 6시에 우리 집에서 생일 파티를 하려고 해요. 우리 반 친구들하고 정우 씨도 올 거예요. 켈리 씨도 시간이 있으면 꼭 오세요.</p>
+            <p>우리 집은 강남역 근처에 있어요. 강남역 3번 출구에서 걸어서 10분쯤 걸려요. 만약에 길을 모르면 저한테 전화하세요. 제가 역 앞으로 마중 나갈게요.</p>
+            <p>우리는 맛있는 음식을 먹으면서 재미있게 이야기할 거예요.</p>
+            <p>그럼 다음 주 토요일에 만나요!</p>
+          </div>
+
+          <!-- Câu 32 -->
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 32</span>Đánh dấu <strong>O</strong> nếu đúng, <strong>X</strong> nếu sai với nội dung bài đọc <span style="font-weight:500; color:var(--muted);">(6 điểm – Mỗi ý 2 điểm)</span></div>
+            <div class="ox-list">
+              <div class="ox-row" data-ox="q32_1">
+                <span class="ox-text kr">1. 다음 주 토요일은 유진 씨의 생일이에요.</span>
+                <div class="ox-btns">
+                  <button type="button" class="ox-btn" data-val="O" onclick="selectOX('q32_1','O')">O (Đúng)</button>
+                  <button type="button" class="ox-btn" data-val="X" onclick="selectOX('q32_1','X')">X (Sai)</button>
+                </div>
+              </div>
+              <div class="ox-row" data-ox="q32_2">
+                <span class="ox-text kr">2. 생일 파티는 식당에서 할 거예요.</span>
+                <div class="ox-btns">
+                  <button type="button" class="ox-btn" data-val="O" onclick="selectOX('q32_2','O')">O (Đúng)</button>
+                  <button type="button" class="ox-btn" data-val="X" onclick="selectOX('q32_2','X')">X (Sai)</button>
+                </div>
+              </div>
+              <div class="ox-row" data-ox="q32_3">
+                <span class="ox-text kr">3. 강남역 3번 출구에서 유진 씨 집까지 걸어서 10분쯤 걸려요.</span>
+                <div class="ox-btns">
+                  <button type="button" class="ox-btn" data-val="O" onclick="selectOX('q32_3','O')">O (Đúng)</button>
+                  <button type="button" class="ox-btn" data-val="X" onclick="selectOX('q32_3','X')">X (Sai)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Câu 33 -->
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 33</span>Trả lời câu hỏi bằng tiếng Hàn <span class="tag-manual" style="margin-left:6px;">GV chấm — 4 điểm</span></div>
+            <div class="form-group">
+              <label class="kr" for="q33_1">1. 파티에 누가 올 거예요? (2 điểm)</label>
+              <input id="q33_1" name="q33_1" type="text" class="form-control kr" placeholder="Nhập câu trả lời bằng tiếng Hàn..." />
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="kr" for="q33_2">2. 켈리 씨가 길을 모르면 유진 씨가 무엇을 해 줄 거예요? (2 điểm)</label>
+              <input id="q33_2" name="q33_2" type="text" class="form-control kr" placeholder="Nhập câu trả lời bằng tiếng Hàn..." />
+            </div>
+          </div>
+        </div>
+
+        <!-- Bài đọc 2 -->
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>Bài đọc 2 — Đọc đoạn văn sau và trả lời câu hỏi</span>
+            <span class="sub-pts">10 điểm</span>
+          </div>
+
+          <div class="passage-card kr">
+            <div class="passage-badge">📖 Đoạn văn về chuyến du lịch</div>
+            <p>저는 여행을 아주 좋아합니다. 지난 여름 방학에 친구들과 함께 부산에 갔습니다. 서울역에서 부산역까지 KTX를 타고 갔습니다. 2시간 40분쯤 걸렸습니다.</p>
+            <p>부산은 경치가 정말 아름답고 맛있는 음식도 많습니다. 우리는 바다에서 수영도 하고 맛있는 생선회도 많이 먹었습니다. 그리고 밤에는 바다를 구경하면서 사진도 많이 찍었습니다.</p>
+            <p>날씨가 조금 더웠지만 정말 즐거웠습니다. 다음 방학에는 제주도에 가고 싶습니다.</p>
+          </div>
+
+          <!-- Câu 34 -->
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 34.1</span><span class="kr">글쓴이(Người viết)는 부산에 무엇을 타고 갔습니까?</span> <span style="font-weight:500; color:var(--muted);">(2 điểm)</span></div>
+            <div class="options-grid" data-q="q34_1">
+              <label class="opt-card"><input type="radio" name="q34_1" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">버스</span></label>
+              <label class="opt-card"><input type="radio" name="q34_1" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">비행기</span></label>
+              <label class="opt-card"><input type="radio" name="q34_1" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">KTX(기차)</span></label>
+              <label class="opt-card"><input type="radio" name="q34_1" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">배</span></label>
+            </div>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 34.2</span><span class="kr">글쓴이는 다음 방학에 어디에 가고 싶습니까?</span> <span style="font-weight:500; color:var(--muted);">(2 điểm)</span></div>
+            <div class="options-grid" data-q="q34_2">
+              <label class="opt-card"><input type="radio" name="q34_2" value="A" /><span class="opt-letter">A</span><span class="opt-text kr">서울</span></label>
+              <label class="opt-card"><input type="radio" name="q34_2" value="B" /><span class="opt-letter">B</span><span class="opt-text kr">부산</span></label>
+              <label class="opt-card"><input type="radio" name="q34_2" value="C" /><span class="opt-letter">C</span><span class="opt-text kr">고향</span></label>
+              <label class="opt-card"><input type="radio" name="q34_2" value="D" /><span class="opt-letter">D</span><span class="opt-text kr">제주도</span></label>
+            </div>
+          </div>
+
+          <!-- Câu 35 -->
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 35</span><span class="kr">글쓴이는 부산에서 무엇을 했습니까? 2가지를 쓰세요.</span> (Người viết đã làm gì ở Busan? Hãy viết 2 hoạt động) <span class="tag-manual" style="margin-left:6px;">GV chấm — 4 điểm</span></div>
+            <div class="form-group">
+              <label for="q35_1">Hoạt động 1:</label>
+              <input id="q35_1" name="q35_1" type="text" class="form-control kr" placeholder="Nhập hoạt động thứ nhất bằng tiếng Hàn..." />
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="q35_2">Hoạt động 2:</label>
+              <input id="q35_2" name="q35_2" type="text" class="form-control kr" placeholder="Nhập hoạt động thứ hai bằng tiếng Hàn..." />
+            </div>
+          </div>
+
+          <!-- Câu 36 -->
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 36</span>Đánh dấu <strong>O (Đúng)</strong> hoặc <strong>X (Sai)</strong> <span style="font-weight:500; color:var(--muted);">(2 điểm)</span></div>
+            <div class="ox-list">
+              <div class="ox-row" data-ox="q36">
+                <span class="ox-text kr">부산은 날씨가 추웠지만 아주 즐거웠습니다.</span>
+                <div class="ox-btns">
+                  <button type="button" class="ox-btn" data-val="O" onclick="selectOX('q36','O')">O (Đúng)</button>
+                  <button type="button" class="ox-btn" data-val="X" onclick="selectOX('q36','X')">X (Sai)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-nav-footer">
+          <span class="section-lock-note">🔒 Không thể quay lại phần trước sau khi chuyển</span>
+          <button type="button" class="btn btn-primary" onclick="openNextSectionModal(3)">Hoàn thành Phần III &amp; sang Phần IV →</button>
+        </div>
+      </section>
+
+      <!-- ========== PHẦN IV: DỊCH THUẬT 2 CHIỀU (15 ĐIỂM) ========== -->
+      <section class="exam-section" data-sec="3">
+        <div class="section-header-card">
+          <div>
+            <h2>PHẦN IV: DỊCH THUẬT 2 CHIỀU <span class="kr">(번역)</span></h2>
+            <p>Dịch chính xác nghĩa và vận dụng đúng cấu trúc ngữ pháp giáo trình SNU 1B. Phần này sẽ được giáo viên chấm trực tiếp.</p>
+          </div>
+          <div class="section-meta-badge">10 Phút &nbsp;|&nbsp; 15 Điểm</div>
+        </div>
+
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>A. Dịch từ tiếng Hàn sang tiếng Việt</span>
+            <span class="sub-pts">7.5 điểm — Mỗi câu 2.5 điểm</span>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 37</span><span class="kr">어제 밤에 늦게 자서 오늘 아침에 일찍 못 일어났어요.</span></div>
+            <textarea class="essay-textarea" name="q37" placeholder="Nhập bản dịch tiếng Việt..."></textarea>
+          </div>
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 38</span><span class="kr">오후 2시부터 5시까지 도서관에서 한국어를 공부할 거예요.</span></div>
+            <textarea class="essay-textarea" name="q38" placeholder="Nhập bản dịch tiếng Việt..."></textarea>
+          </div>
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 39</span><span class="kr">이 코트가 좀 두껍지만 따뜻하고 예뻐서 한번 입어 보고 싶어요.</span></div>
+            <textarea class="essay-textarea" name="q39" placeholder="Nhập bản dịch tiếng Việt..."></textarea>
+          </div>
+        </div>
+
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span>B. Dịch từ tiếng Việt sang tiếng Hàn</span>
+            <span class="sub-pts">7.5 điểm — Mỗi câu 2.5 điểm</span>
+          </div>
+
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 40</span>Từ ký túc xá đến trường đi bằng xe đạp mất khoảng 15 phút.</div>
+            <textarea class="essay-textarea kr" name="q40" placeholder="Nhập bản dịch tiếng Hàn..."></textarea>
+          </div>
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 41</span>Vì bị đau bụng nên tôi chỉ ăn cháo (<span class="kr">죽</span>) thôi, không thể ăn cơm được.</div>
+            <textarea class="essay-textarea kr" name="q41" placeholder="Nhập bản dịch tiếng Hàn..."></textarea>
+          </div>
+          <div class="q-item">
+            <div class="q-stem"><span class="q-num">Câu 42</span>Cuối tuần này bạn có thể đến nhà tôi chơi không? Tôi sẽ nấu món ăn Việt Nam ngon cho bạn.</div>
+            <textarea class="essay-textarea kr" name="q42" placeholder="Nhập bản dịch tiếng Hàn..."></textarea>
+          </div>
+        </div>
+
+        <div class="section-nav-footer">
+          <span class="section-lock-note">🔒 Không thể quay lại phần trước sau khi chuyển</span>
+          <button type="button" class="btn btn-primary" onclick="openNextSectionModal(4)">Hoàn thành Phần IV &amp; sang Phần V →</button>
+        </div>
+      </section>
+
+      <!-- ========== PHẦN V: VIẾT (10 ĐIỂM) ========== -->
+      <section class="exam-section" data-sec="4">
+        <div class="section-header-card">
+          <div>
+            <h2>PHẦN V: VIẾT <span class="kr">(쓰기)</span></h2>
+            <p>Viết đoạn văn tiếng Hàn đảm bảo đủ nội dung, đúng chính tả và sử dụng cấu trúc yêu cầu.</p>
+          </div>
+          <div class="section-meta-badge">15 Phút &nbsp;|&nbsp; 10 Điểm</div>
+        </div>
+
+        <div class="sub-block">
+          <div class="sub-block-title">
+            <span><span class="q-num">Câu 43</span>Viết đoạn văn ngắn (khoảng 6 – 8 câu) bằng tiếng Hàn</span>
+            <span class="sub-pts">10 điểm — GV chấm</span>
+          </div>
+
+          <p style="margin-bottom: 14px; font-size: 15px;">
+            Hãy viết một đoạn văn ngắn (khoảng 6 – 8 câu) bằng tiếng Hàn giới thiệu về <strong>kế hoạch kỳ nghỉ sắp tới</strong> hoặc <strong>một chuyến du lịch đáng nhớ của bạn</strong> (Chủ đề Bài 13 &amp; 15).
+          </p>
+
+          <div class="writing-reqs">
+            <strong>Yêu cầu bắt buộc trong bài viết:</strong>
+            <ul>
+              <li>Đi đâu, vào lúc nào, đi cùng ai?</li>
+              <li>Đi bằng phương tiện gì, mất bao lâu? <span class="kr">(N(으)로, 에서 ~ 까지, 걸리다)</span></li>
+              <li>Định làm gì hoặc đã làm gì ở đó? (Sử dụng ít nhất 2 cấu trúc: <span class="kr">V-(으)려고 하다, V-고 싶다, V-(으)면서, A/V-(으)면</span>)</li>
+            </ul>
+          </div>
+
+          <textarea id="q43" name="q43" class="essay-textarea tall kr" placeholder="Viết đoạn văn tiếng Hàn của bạn tại đây (khoảng 6 - 8 câu)..."></textarea>
+          <div class="counter-bar">
+            <span>Gợi ý: Viết rõ ràng có dấu chấm cuối mỗi câu.</span>
+            <span><strong id="q43Sentences">0</strong> câu &nbsp;|&nbsp; <strong id="q43Chars">0</strong> ký tự</span>
+          </div>
+        </div>
+
+        <div class="section-nav-footer">
+          <span class="section-lock-note">✓ Đây là phần cuối cùng của bài thi online</span>
+          <button type="button" class="btn btn-success" onclick="openSubmitModal()">✓ Kiểm tra &amp; Nộp bài thi</button>
+        </div>
+      </section>
+
+    </form>
+
+    <!-- ==================== SCREEN 3: RESULT ==================== -->
+    <section id="screenResult" class="hidden">
+      <div class="result-card">
+        <div class="result-hero">
+          <div class="score-ring-wrap">
+            <svg viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="10"></circle>
+              <circle id="scoreRingCircle" cx="60" cy="60" r="52" fill="none" stroke="#79C6D2" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" style="transition: stroke-dashoffset 0.9s ease;"></circle>
+            </svg>
+            <div class="score-ring-center">
+              <strong id="resAutoScore">0</strong>
+              <span>/ 57 điểm tự chấm</span>
+            </div>
+          </div>
+          <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 6px;">Chúc mừng bạn đã hoàn thành bài thi!</h2>
+          <p id="resStudentLine" style="color: rgba(255,255,255,0.85); font-size: 14.5px;"></p>
+          <div id="syncBanner" class="sync-banner saving">⏳ Đang gửi kết quả về Google Sheet Trung tâm Yena...</div>
+          <div id="retrySyncWrap" class="hidden" style="margin-top: 10px;">
+            <button type="button" class="btn btn-outline" style="padding: 8px 16px; font-size: 13px;" onclick="retrySyncToSheet()">↻ Gửi lại kết quả</button>
+          </div>
+        </div>
+
+        <div class="result-body">
+          <div class="breakdown-grid">
+            <div class="bd-card">
+              <span>I. Nghe hiểu</span>
+              <strong id="bdListen">0 / 20</strong>
+            </div>
+            <div class="bd-card">
+              <span>II. Từ vựng &amp; NP</span>
+              <strong id="bdVG">0 / 25</strong>
+            </div>
+            <div class="bd-card">
+              <span>III. Đọc (TN)</span>
+              <strong id="bdRead">0 / 12</strong>
+            </div>
+            <div class="bd-card pending">
+              <span>Tự luận (Đọc·Dịch·Viết)</span>
+              <strong>Chờ GV chấm (/33đ)</strong>
+            </div>
+          </div>
+
+          <div class="note-box" style="margin-bottom: 20px;">
+            <strong style="color: var(--navy);">Thông báo từ Yena Language Center:</strong>
+            <div style="margin-top: 4px;">
+              Bài làm tự luận (<strong>Đọc trả lời ngắn 8đ, Dịch 2 chiều 15đ, Viết 10đ</strong>) đã được gửi về giáo viên chấm điểm. <strong>Phần thi Nói (10đ)</strong> sẽ được kiểm tra trực tiếp tại lớp để tổng hợp điểm <strong>/100</strong> và gửi nhận xét qua Zalo/SĐT bạn đã đăng ký.
+            </div>
+          </div>
+
+          <div id="reviewSection" class="hidden">
+            <div class="section-mini-title">
+              <span class="yena-dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></span>
+              Chi tiết kết quả phần chấm tự động (57 điểm)
+            </div>
+            <div class="review-list" id="reviewList"></div>
+          </div>
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-outline" onclick="window.print()">🖨 In / Lưu PDF kết quả</button>
+            <button type="button" class="btn btn-primary" onclick="startFreshAttempt()">Làm bài thi mới</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== NEXT SECTION CONFIRM MODAL ==================== -->
+  <div id="nextSectionModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="nextModalTitle">
+    <div class="modal-box">
+      <h3 id="nextModalTitle">Chuyển sang phần tiếp theo?</h3>
+      <p id="nextModalDesc">Sau khi chuyển sang phần tiếp theo, bạn sẽ <strong>không thể quay lại</strong> chỉnh sửa đáp án của phần hiện tại.</p>
+      <div class="modal-summary" id="nextModalSummary"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeNextSectionModal()">Ở lại kiểm tra</button>
+        <button type="button" class="btn btn-primary" onclick="confirmNextSection()">Xác nhận chuyển phần →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SUBMIT CONFIRM MODAL ==================== -->
+  <div id="submitModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <h3 id="modalTitle">Xác nhận nộp bài thi?</h3>
+      <p>Sau khi nộp bài, kết quả và toàn bộ bài làm của bạn sẽ được gửi ngay về hệ thống của Trung tâm Yena.</p>
+      <div class="modal-summary" id="modalSummary"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" onclick="closeSubmitModal()">Kiểm tra lại</button>
+        <button type="button" id="btnConfirmSubmit" class="btn btn-success" onclick="submitExam(false)">Xác nhận nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       CẤU HÌNH HỆ THỐNG (GIÁO VIÊN / ADMIN CHỈ CẦN SỬA TẠI ĐÂY)
+       ========================================================================= */
+    const EXAM_CONFIG = {
+      // 1. Dán URL Web App của Google Apps Script vào giữa dấu nháy kép bên dưới:
+      //    Ví dụ: "https://script.google.com/macros/s/AKfycbxxxxxxxx/exec"
+      GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwAo998uNRaU2xkqguQcPaoFbtByZPArZwB5j4mjTXzLZEVRCo_jPiEcpwqFIK-pMh_/exec",
+
+      // 2. Thời gian làm bài online (phút) — 5 phần (không gồm phần Nói thi tại lớp)
+      DURATION_MINUTES: 70,
+
+      // 3. Số lượt bấm phát tối đa mỗi file nghe: bắt buộc 1 (vì file nghe đã đọc sẵn 2 lần)
+      MAX_AUDIO_PLAYS: 1,
+
+      // 4. Có hiển thị bảng đối chiếu đáp án đúng/sai ngay sau khi học viên nộp bài không?
+      //    true = hiện đáp án chi tiết | false = chỉ hiện điểm tổng (dùng cho thi nghiêm túc)
+      SHOW_REVIEW_AFTER_SUBMIT: true,
+
+      // 5. Đường dẫn 6 file nghe (mặc định dùng thư mục audio/ đi kèm; có thể thay bằng link https://...)
+      AUDIO_URLS: {
+        track1: "audio/track-1.mp3",
+        track2: "audio/track-2.mp3",
+        track3: "audio/track-3.mp3",
+        track4: "audio/track-4.mp3",
+        track56: "audio/track-5-6.mp3",
+        outro: "audio/outro.mp3"
+      }
+    };
+
+    /* =========================================================================
+       ĐÁP ÁN CHÍNH THỨC (DỄ DÀNG CHỈNH SỬA KHI CẦN)
+       ========================================================================= */
+    const ANSWER_KEY = {
+      // Phần I: Nghe hiểu (20đ)
+      q1: { ans: "C", pts: 2.5, label: "C. 76살" },
+      q2: { ans: "B", pts: 2.5, label: "B. 감기에 걸려서" },
+      q3: { ans: "D", pts: 2.5, label: "D. 버스" },
+      q4: { ans: "C", pts: 2.5, label: "C. 좀 커서" },
+      // Câu 5: 4đ (2đ thời gian + 2đ món đồ)
+      q5_time_hours: ["6", "06", "여섯", "여섯시", "6시"],
+      q5_time_mins: ["30", "삼십", "반", "30분", "삼십분"],
+      q5_item_accept: ["케이크", "케익", "생일케이크", "케이크를", "케이크요"],
+      q6_1: { ans: "O", pts: 2, label: "O" },
+      q6_2: { ans: "X", pts: 2, label: "X" },
+      q6_3: { ans: "O", pts: 2, label: "O" },
+
+      // Phần II: Từ vựng & Ngữ pháp (25đ)
+      q7:  { ans: "c", pts: 1, label: "c. 나이 (높임말)" },
+      q8:  { ans: "a", pts: 1, label: "a. 신다" },
+      q9:  { ans: "b", pts: 1, label: "b. 쓰다" },
+      q10: { ans: "d", pts: 1, label: "d. 예매하다" },
+      q11: { ans: "e", pts: 1, label: "e. 나다" },
+
+      q12: { ans: "C", pts: 1, label: "C. 주무세요" },
+      q13: { ans: "B", pts: 1, label: "B. 푹" },
+      q14: { ans: "D", pts: 1, label: "D. 갈아타요" },
+      q15: { ans: "A", pts: 1, label: "A. 돈을 바꿀 거예요" },
+      q16: { ans: "C", pts: 1, label: "C. 열심히" },
+
+      q17: { ans: "C", pts: 1, label: "C. 께서" },
+      q18: { ans: "B", pts: 1, label: "B. 찍지 마세요" },
+      q19: { ans: "B", pts: 1, label: "B. 운전하고 있어서" },
+      q20: { ans: "C", pts: 1, label: "C. 한테" },
+      q21: { ans: "A", pts: 1, label: "A. 아파서" },
+      q22: { ans: "B", pts: 1, label: "B. 큰" },
+      // Lưu ý: Đáp án gốc trong tài liệu đề thi ghi B (먹고 싶어 해요). Nếu giáo viên muốn đổi sang A (먹고 싶어요), sửa "B" thành "A".
+      q23: { ans: "B", pts: 1, label: "B. 먹고 싶어 해요" },
+      q24: { ans: "B", pts: 1, label: "B. 타면" },
+
+      // Chia động/tính từ (7đ) — chấp nhận các biến thể chuẩn & bỏ khoảng trắng/dấu câu thừa
+      q25: { accept: ["공부해야돼요", "공부해야해요", "공부해야됩니다", "공부해야합니다"], pts: 1, label: "공부해야 돼요 (공부해야 해요)" },
+      q26: { accept: ["돌아가려고해요", "돌아가려고합니다"], pts: 1, label: "돌아가려고 해요" },
+      q27: { accept: ["도와주세요", "도와주십시오"], pts: 1, label: "도와주세요" },
+      q28: { accept: ["긴"], pts: 1, label: "긴" },
+      q29: { accept: ["읽는"], pts: 1, label: "읽는" },
+      q30: { accept: ["만나러"], pts: 1, label: "만나러" },
+      q31: { accept: ["들으면서"], pts: 1, label: "들으면서" },
+
+      // Phần III: Đọc hiểu - Trắc nghiệm & O/X (12đ)
+      q32_1: { ans: "X", pts: 2, label: "X" },
+      q32_2: { ans: "X", pts: 2, label: "X" },
+      q32_3: { ans: "O", pts: 2, label: "O" },
+      q34_1: { ans: "C", pts: 2, label: "C. KTX(기차)" },
+      q34_2: { ans: "D", pts: 2, label: "D. 제주도" },
+      q36:   { ans: "X", pts: 2, label: "X" }
+    };
+
+    const STORAGE_KEY = "yena_snu1b_exam_state_v2";
+    const SECTION_LABELS = [
+      "Phần I: Nghe hiểu",
+      "Phần II: Từ vựng & Ngữ pháp",
+      "Phần III: Đọc hiểu",
+      "Phần IV: Dịch thuật 2 chiều",
+      "Phần V: Viết"
+    ];
+    let pendingNextSec = null;
+
+    /* =========================================================================
+       TRẠNG THÁI BÀI THI
+       ========================================================================= */
+    let state = {
+      started: false,
+      submitted: false,
+      submissionId: "",
+      student: { fullName: "", phone: "", classCode: "", email: "" },
+      startedAt: null,
+      remainingSeconds: EXAM_CONFIG.DURATION_MINUTES * 60,
+      currentSec: 0,
+      answers: {},
+      audioPlays: { track1: 0, track2: 0, track3: 0, track4: 0, track56: 0 }
+    };
+
+    let timerInterval = null;
+    let lastPayload = null;
+    const audioObjects = {};
+    let activeTrackKey = null;
+
+    /* =========================================================================
+       KHỞI TẠO & LƯU TỰ ĐỘNG
+       ========================================================================= */
+    document.addEventListener("DOMContentLoaded", () => {
+      initAudioPlayers();
+      bindFormEvents();
+      checkSavedProgress();
+      setupIframeAutoResize();
+    });
+
+    function checkSavedProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved && saved.started && !saved.submitted && saved.student && saved.student.fullName) {
+          document.getElementById("resumeBox").classList.remove("hidden");
+          document.getElementById("resumeInfo").textContent =
+            `Học viên: ${saved.student.fullName} (${saved.student.phone}) — Còn lại ${formatMMSS(saved.remainingSeconds || 0)}.`;
+        }
+      } catch (e) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function clearSavedAndReset() {
+      localStorage.removeItem(STORAGE_KEY);
+      document.getElementById("resumeBox").classList.add("hidden");
+    }
+
+    function resumeSavedExam() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        if (!saved) return;
+        state = Object.assign(state, saved);
+        enterExamScreen();
+        restoreAnswersToDOM();
+        updateProgressUI();
+        updateAllAudioBadges();
+      } catch (e) {
+        clearSavedAndReset();
+      }
+    }
+
+    /* =========================================================================
+       ĐĂNG KÝ THÔNG TIN HỌC VIÊN
+       ========================================================================= */
+    document.getElementById("regForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nameEl = document.getElementById("inpName");
+      const phoneEl = document.getElementById("inpPhone");
+      const classEl = document.getElementById("inpClass");
+      const emailEl = document.getElementById("inpEmail");
+
+      const fullName = nameEl.value.trim();
+      const phoneRaw = phoneEl.value.trim().replace(/[\s.-]/g, "");
+      let valid = true;
+
+      if (fullName.length < 2) {
+        document.getElementById("fgName").classList.add("invalid");
+        valid = false;
+      } else {
+        document.getElementById("fgName").classList.remove("invalid");
+      }
+
+      if (!/^(\+?84|0)?\d{9,10}$/.test(phoneRaw)) {
+        document.getElementById("fgPhone").classList.add("invalid");
+        valid = false;
+      } else {
+        document.getElementById("fgPhone").classList.remove("invalid");
+      }
+
+      if (!valid) return;
+
+      state = {
+        started: true,
+        submitted: false,
+        submissionId: "SNU1B-" + Date.now().toString(36).toUpperCase() + "-" + Math.random().toString(36).slice(2, 6).toUpperCase(),
+        student: {
+          fullName,
+          phone: phoneRaw,
+          classCode: classEl.value.trim(),
+          email: emailEl.value.trim()
+        },
+        startedAt: Date.now(),
+        remainingSeconds: EXAM_CONFIG.DURATION_MINUTES * 60,
+        currentSec: 0,
+        answers: {},
+        audioPlays: { track1: 0, track2: 0, track3: 0, track4: 0, track56: 0 }
+      };
+
+      document.getElementById("screenExam").reset();
+      document.querySelectorAll(".opt-card.selected").forEach(el => el.classList.remove("selected"));
+      document.querySelectorAll(".ox-btn").forEach(el => el.classList.remove("active-o", "active-x"));
+      saveState();
+      enterExamScreen();
+      updateProgressUI();
+      updateAllAudioBadges();
+    });
+
+    function enterExamScreen() {
+      document.getElementById("screenLanding").classList.add("hidden");
+      document.getElementById("screenResult").classList.add("hidden");
+      document.getElementById("examTopbar").classList.remove("hidden");
+      document.getElementById("sectionTabsWrap").classList.remove("hidden");
+      document.getElementById("screenExam").classList.remove("hidden");
+
+      const initials = state.student.fullName.trim().split(/\s+/).slice(-1)[0].charAt(0).toUpperCase() || "Y";
+      document.getElementById("topAvatar").textContent = initials;
+      document.getElementById("topStudentName").textContent = state.student.fullName;
+      document.getElementById("topStudentSub").textContent =
+        state.student.phone + (state.student.classCode ? " • " + state.student.classCode : "");
+
+      renderSectionView(state.currentSec || 0, false);
+      startTimer();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      notifyParentResize();
+    }
+
+    /* =========================================================================
+       ĐỒNG HỒ ĐẾM NGƯỢC
+       ========================================================================= */
+    function startTimer() {
+      if (timerInterval) clearInterval(timerInterval);
+      renderTimer();
+      timerInterval = setInterval(() => {
+        if (state.submitted) {
+          clearInterval(timerInterval);
+          return;
+        }
+        state.remainingSeconds = Math.max(0, state.remainingSeconds - 1);
+        renderTimer();
+        if (state.remainingSeconds % 5 === 0) saveState();
+        if (state.remainingSeconds <= 0) {
+          clearInterval(timerInterval);
+          submitExam(true);
+        }
+      }, 1000);
+    }
+
+    function renderTimer() {
+      const el = document.getElementById("timerDisplay");
+      const pill = document.getElementById("timerPill");
+      el.textContent = formatMMSS(state.remainingSeconds);
+      pill.classList.remove("warn", "danger");
+      if (state.remainingSeconds <= 180) {
+        pill.classList.add("danger");
+      } else if (state.remainingSeconds <= 600) {
+        pill.classList.add("warn");
+      }
+    }
+
+    function formatMMSS(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+    }
+
+    /* =========================================================================
+       CHUYỂN PHẦN THI TUẦN TỰ (KHÔNG ĐƯỢC NHẢY CÓC / KHÔNG QUAY LẠI)
+       ========================================================================= */
+    function renderSectionView(idx, scrollTop = true) {
+      const safeIdx = Math.max(0, Math.min(4, Number(idx) || 0));
+      state.currentSec = safeIdx;
+
+      document.querySelectorAll(".exam-section").forEach(sec => {
+        sec.classList.toggle("active", Number(sec.dataset.sec) === safeIdx);
+      });
+
+      document.querySelectorAll(".sec-tab").forEach(tab => {
+        const s = Number(tab.dataset.sec);
+        tab.classList.remove("active", "completed");
+        const icon = tab.querySelector(".tab-icon");
+        if (s < safeIdx) {
+          tab.classList.add("completed");
+          if (icon) icon.textContent = "✓";
+        } else if (s === safeIdx) {
+          tab.classList.add("active");
+          if (icon) icon.textContent = "●";
+        } else {
+          if (icon) icon.textContent = "🔒";
+        }
+      });
+
+      // Chỉ hiện nút Nộp bài nhanh trên thanh topbar khi đã đến phần cuối (Phần V: Viết)
+      const topSubmitBtn = document.getElementById("btnSubmitTop");
+      if (topSubmitBtn) topSubmitBtn.classList.toggle("hidden", safeIdx !== 4);
+
+      const activeTab = document.querySelector(`.sec-tab[data-sec="${safeIdx}"]`);
+      if (activeTab) activeTab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      saveState();
+      if (scrollTop) window.scrollTo({ top: 0, behavior: "smooth" });
+      notifyParentResize();
+    }
+
+    function openNextSectionModal(nextIdx) {
+      // Bắt buộc đi đúng thứ tự từng bước một
+      if (nextIdx !== state.currentSec + 1 || nextIdx > 4) return;
+
+      // Không cho bỏ dở nếu đang phát dở file nghe
+      if (activeTrackKey && audioObjects[activeTrackKey] && !audioObjects[activeTrackKey].paused) {
+        alert("File nghe hiện tại đang phát. Vui lòng nghe xong trước khi chuyển sang phần tiếp theo.");
+        return;
+      }
+
+      pendingNextSec = nextIdx;
+      const stats = getCompletionStats();
+      const curStats = stats.perSec[state.currentSec];
+      const curName = SECTION_LABELS[state.currentSec];
+      const nextName = SECTION_LABELS[nextIdx];
+
+      document.getElementById("nextModalTitle").textContent = `Chuyển sang ${nextName}?`;
+      const warnColor = curStats.done === curStats.total ? "var(--success)" : "#B45309";
+      const missing = curStats.total - curStats.done;
+      let summaryHtml = `
+        <div><span>Phần hiện tại (${curName})</span><strong style="color:${warnColor}">${curStats.done} / ${curStats.total} câu đã làm</strong></div>
+        <div><span>Phần tiếp theo</span><strong>${nextName}</strong></div>
+      `;
+      if (missing > 0) {
+        summaryHtml += `<div style="color:var(--danger); font-weight:600; padding-top:6px;">⚠ Bạn còn ${missing} câu chưa điền ở phần này.</div>`;
+      }
+      document.getElementById("nextModalSummary").innerHTML = summaryHtml;
+      document.getElementById("nextSectionModal").classList.remove("hidden");
+    }
+
+    function closeNextSectionModal() {
+      pendingNextSec = null;
+      document.getElementById("nextSectionModal").classList.add("hidden");
+    }
+
+    function confirmNextSection() {
+      if (pendingNextSec === null) return;
+      const target = pendingNextSec;
+      closeNextSectionModal();
+      stopAllAudio();
+      renderSectionView(target, true);
+    }
+
+    /* =========================================================================
+       XỬ LÝ AUDIO PHẦN NGHE HIỂU (CHỈ ĐƯỢC NGHE ĐÚNG 1 LẦN DUY NHẤT)
+       ========================================================================= */
+    function initAudioPlayers() {
+      const keys = ["track1", "track2", "track3", "track4", "track56"];
+      keys.forEach((key) => {
+        const audio = new Audio();
+        audio.preload = "metadata";
+        audio.src = EXAM_CONFIG.AUDIO_URLS[key];
+        audioObjects[key] = audio;
+
+        audio.addEventListener("loadedmetadata", () => {
+          updateAudioTimeUI(key, 0, audio.duration);
+        });
+        audio.addEventListener("timeupdate", () => {
+          updateAudioTimeUI(key, audio.currentTime, audio.duration);
+        });
+        audio.addEventListener("playing", () => {
+          updateAllAudioBadges();
+        });
+        audio.addEventListener("ended", () => {
+          activeTrackKey = null;
+          updateAllAudioBadges();
+        });
+        audio.addEventListener("error", () => {
+          const err = document.getElementById("err-" + key);
+          if (err) err.style.display = "block";
+          if (activeTrackKey === key) activeTrackKey = null;
+          updateAllAudioBadges();
+        });
+      });
+    }
+
+    function playAudioOnce(key) {
+      const audio = audioObjects[key];
+      if (!audio) return;
+
+      const maxP = EXAM_CONFIG.MAX_AUDIO_PLAYS || 1;
+      const used = state.audioPlays[key] || 0;
+
+      // Đã nghe rồi -> khóa tuyệt đối, không cho phát lại
+      if (used >= maxP) return;
+
+      // Đang phát một file nghe khác -> không cho cắt ngang để tránh mất lượt
+      if (activeTrackKey && activeTrackKey !== key && audioObjects[activeTrackKey] && !audioObjects[activeTrackKey].paused) {
+        alert("Đang phát file nghe của câu khác. Vui lòng nghe hết trước khi mở câu tiếp theo.");
+        return;
+      }
+
+      // Đang phát chính file này -> không cho dừng/tua
+      if (!audio.paused) return;
+
+      const err = document.getElementById("err-" + key);
+      if (err) err.style.display = "none";
+
+      // Ghi nhận ngay lượt nghe (lưu localStorage để tải lại trang cũng không nghe lại được)
+      state.audioPlays[key] = used + 1;
+      activeTrackKey = key;
+      saveState();
+      updateAllAudioBadges();
+
+      audio.currentTime = 0;
+      audio.play().catch(() => {
+        // Nếu lỗi tải file trước khi phát được -> hoàn lại lượt cho học viên
+        state.audioPlays[key] = used;
+        activeTrackKey = null;
+        saveState();
+        updateAllAudioBadges();
+        if (err) err.style.display = "block";
+      });
+    }
+
+    function stopAllAudio() {
+      Object.keys(audioObjects).forEach(k => {
+        const a = audioObjects[k];
+        if (!a.paused) a.pause();
+      });
+      activeTrackKey = null;
+      updateAllAudioBadges();
+    }
+
+    function updateAudioTimeUI(key, cur, dur) {
+      const bar = document.getElementById("bar-" + key);
+      const timeEl = document.getElementById("time-" + key);
+      if (bar && dur > 0) bar.style.width = Math.min(100, (cur / dur) * 100) + "%";
+      if (timeEl && dur > 0) {
+        timeEl.textContent = formatShortTime(cur) + " / " + formatShortTime(dur);
+      }
+    }
+
+    function formatShortTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return m + ":" + String(s).padStart(2, "0");
+    }
+
+    function updateAllAudioBadges() {
+      const maxP = EXAM_CONFIG.MAX_AUDIO_PLAYS || 1;
+      ["track1", "track2", "track3", "track4", "track56"].forEach(key => {
+        const used = state.audioPlays[key] || 0;
+        const badge = document.getElementById("plays-" + key);
+        const btn = document.querySelector(`.audio-card[data-track="${key}"] .audio-play-btn`);
+        const isPlaying = activeTrackKey === key && audioObjects[key] && !audioObjects[key].paused;
+        if (!badge || !btn) return;
+
+        btn.classList.remove("playing", "done");
+        badge.classList.remove("exhausted");
+
+        if (isPlaying) {
+          btn.textContent = "🔊";
+          btn.classList.add("playing");
+          btn.disabled = true;
+          badge.textContent = "Đang phát (1/1 lượt)";
+        } else if (used >= maxP) {
+          btn.textContent = "✓";
+          btn.classList.add("done");
+          btn.disabled = true;
+          badge.textContent = "Đã nghe xong (1/1)";
+          badge.classList.add("exhausted");
+        } else {
+          btn.textContent = "▶";
+          btn.disabled = false;
+          badge.textContent = `Chưa nghe (0/${maxP} lượt)`;
+        }
+      });
+    }
+
+    /* =========================================================================
+       TƯƠNG TÁC CÂU HỎI & LƯU ĐÁP ÁN
+       ========================================================================= */
+    function bindFormEvents() {
+      const form = document.getElementById("screenExam");
+
+      // Radio cards
+      form.addEventListener("change", (e) => {
+        const t = e.target;
+        if (t.type === "radio") {
+          const group = t.closest(".options-grid");
+          if (group) {
+            group.querySelectorAll(".opt-card").forEach(c => c.classList.remove("selected"));
+            t.closest(".opt-card").classList.add("selected");
+          }
+          state.answers[t.name] = t.value;
+          saveState();
+          updateProgressUI();
+        } else if (t.tagName === "SELECT") {
+          state.answers[t.name] = t.value;
+          saveState();
+          updateProgressUI();
+        }
+      });
+
+      // Text inputs & textareas
+      form.addEventListener("input", (e) => {
+        const t = e.target;
+        if (t.tagName === "INPUT" || t.tagName === "TEXTAREA") {
+          if (t.name) {
+            state.answers[t.name] = t.value;
+            if (t.id === "q43") updateWritingCounter(t.value);
+            saveState();
+            updateProgressUI();
+          }
+        }
+      });
+    }
+
+    function selectOX(key, val) {
+      state.answers[key] = val;
+      const row = document.querySelector(`.ox-row[data-ox="${key}"]`);
+      if (row) {
+        row.querySelectorAll(".ox-btn").forEach(btn => {
+          btn.classList.remove("active-o", "active-x");
+          if (btn.dataset.val === val) {
+            btn.classList.add(val === "O" ? "active-o" : "active-x");
+          }
+        });
+      }
+      saveState();
+      updateProgressUI();
+    }
+
+    function updateWritingCounter(text) {
+      const clean = text.trim();
+      document.getElementById("q43Chars").textContent = clean.length;
+      const sentences = clean ? clean.split(/[.!?。\n]+/).filter(s => s.trim().length >= 3).length : 0;
+      document.getElementById("q43Sentences").textContent = sentences;
+    }
+
+    function restoreAnswersToDOM() {
+      const form = document.getElementById("screenExam");
+      Object.keys(state.answers).forEach(k => {
+        const val = state.answers[k];
+        if (!val) return;
+        // O/X buttons
+        const oxRow = document.querySelector(`.ox-row[data-ox="${k}"]`);
+        if (oxRow) {
+          selectOX(k, val);
+          return;
+        }
+        // Radio
+        const radio = form.querySelector(`input[type="radio"][name="${k}"][value="${val}"]`);
+        if (radio) {
+          radio.checked = true;
+          radio.closest(".opt-card").classList.add("selected");
+          return;
+        }
+        // Input / Select / Textarea
+        const field = form.querySelector(`[name="${k}"]`);
+        if (field) {
+          field.value = val;
+          if (k === "q43") updateWritingCounter(val);
+        }
+      });
+    }
+
+    /* =========================================================================
+       THEO DÕI TIẾN ĐỘ 43 CÂU
+       ========================================================================= */
+    function getCompletionStats() {
+      const a = state.answers;
+      const has = (k) => !!(a[k] && String(a[k]).trim().length > 0);
+
+      const sec0 = [
+        has("q1"), has("q2"), has("q3"), has("q4"),
+        (has("q5_hour") || has("q5_min")) && has("q5_item"),
+        has("q6_1") && has("q6_2") && has("q6_3")
+      ]; // 6 câu (1-6)
+
+      const sec1 = [];
+      for (let i = 7; i <= 31; i++) sec1.push(has("q" + i)); // 25 câu (7-31)
+
+      const sec2 = [
+        has("q32_1") && has("q32_2") && has("q32_3"),
+        has("q33_1") && has("q33_2"),
+        has("q34_1") && has("q34_2"),
+        has("q35_1") && has("q35_2"),
+        has("q36")
+      ]; // 5 câu (32-36)
+
+      const sec3 = [has("q37"), has("q38"), has("q39"), has("q40"), has("q41"), has("q42")]; // 6 câu (37-42)
+      const sec4 = [has("q43")]; // 1 câu (43)
+
+      const sections = [sec0, sec1, sec2, sec3, sec4];
+      const answered = sections.flat().filter(Boolean).length;
+      const total = 43;
+
+      return {
+        answered,
+        total,
+        perSec: sections.map(arr => ({ done: arr.filter(Boolean).length, total: arr.length }))
+      };
+    }
+
+    function updateProgressUI() {
+      const stats = getCompletionStats();
+      document.getElementById("progressPill").textContent = `${stats.answered} / ${stats.total} câu`;
+      document.getElementById("progressFill").style.width = Math.round((stats.answered / stats.total) * 100) + "%";
+    }
+
+    /* =========================================================================
+       CHẤM ĐIỂM TỰ ĐỘNG (57 ĐIỂM)
+       ========================================================================= */
+    function normKr(str) {
+      return String(str || "")
+        .trim()
+        .replace(/[\s.,!?~'"()]/g, "")
+        .toLowerCase();
+    }
+
+    function gradeExam() {
+      const a = state.answers;
+      let listenScore = 0;
+      let vgScore = 0;
+      let readAutoScore = 0;
+      const review = [];
+      const listenLog = [];
+      const vgLog = [];
+      const readLog = [];
+
+      function checkExact(qKey, displayNum, bucket) {
+        const spec = ANSWER_KEY[qKey];
+        const userVal = (a[qKey] || "").trim();
+        const ok = userVal === spec.ans;
+        const earned = ok ? spec.pts : 0;
+        if (bucket === "listen") { listenScore += earned; listenLog.push(`${displayNum}:${userVal || "-"}(${ok ? "✓" : "✗"})`); }
+        if (bucket === "vg") { vgScore += earned; vgLog.push(`${displayNum}:${userVal || "-"}(${ok ? "✓" : "✗"})`); }
+        if (bucket === "read") { readAutoScore += earned; readLog.push(`${displayNum}:${userVal || "-"}(${ok ? "✓" : "✗"})`); }
+        review.push({ num: displayNum, user: userVal || "(Bỏ trống)", key: spec.label, ok, earned, max: spec.pts });
+      }
+
+      // Phần I: Câu 1-4
+      checkExact("q1", "Câu 1", "listen");
+      checkExact("q2", "Câu 2", "listen");
+      checkExact("q3", "Câu 3", "listen");
+      checkExact("q4", "Câu 4", "listen");
+
+      // Câu 5.1 (Thời gian — 2đ)
+      const hRaw = (a.q5_hour || "").trim();
+      const mRaw = (a.q5_min || "").trim();
+      const hNorm = normKr(hRaw);
+      const mNorm = normKr(mRaw);
+      const combinedTime = normKr(hRaw + " " + mRaw);
+      const timeOk =
+        (ANSWER_KEY.q5_time_hours.includes(hNorm) && ANSWER_KEY.q5_time_mins.includes(mNorm)) ||
+        ["6시30분", "6시반", "여섯시반", "여섯시삼십분", "630"].includes(combinedTime);
+      const timePts = timeOk ? 2 : 0;
+      listenScore += timePts;
+      const timeDisplay = (hRaw || mRaw) ? `${hRaw} 시 ${mRaw} 분` : "(Bỏ trống)";
+      listenLog.push(`C5-Giờ:${timeDisplay}(${timeOk ? "✓" : "✗"})`);
+      review.push({ num: "Câu 5a", user: timeDisplay, key: "여섯(6) 시 삼십(30/반) 분", ok: timeOk, earned: timePts, max: 2 });
+
+      // Câu 5.2 (Món đồ — 2đ)
+      const itemRaw = (a.q5_item || "").trim();
+      const itemNorm = normKr(itemRaw);
+      const itemOk = ANSWER_KEY.q5_item_accept.some(acc => itemNorm === acc || itemNorm.includes("케이크") || itemNorm.includes("케익"));
+      const itemPts = itemOk ? 2 : 0;
+      listenScore += itemPts;
+      listenLog.push(`C5-Đồ:${itemRaw || "-"}(${itemOk ? "✓" : "✗"})`);
+      review.push({ num: "Câu 5b", user: itemRaw || "(Bỏ trống)", key: "케이크", ok: itemOk, earned: itemPts, max: 2 });
+
+      // Câu 6 (O/X — 6đ)
+      checkExact("q6_1", "Câu 6.1", "listen");
+      checkExact("q6_2", "Câu 6.2", "listen");
+      checkExact("q6_3", "Câu 6.3", "listen");
+
+      // Phần II: Câu 7-24
+      for (let i = 7; i <= 24; i++) {
+        checkExact("q" + i, "Câu " + i, "vg");
+      }
+
+      // Phần II: Câu 25-31 (Chia động từ — 7đ)
+      for (let i = 25; i <= 31; i++) {
+        const key = "q" + i;
+        const spec = ANSWER_KEY[key];
+        const raw = (a[key] || "").trim();
+        const norm = normKr(raw);
+        const ok = spec.accept.includes(norm);
+        const earned = ok ? spec.pts : 0;
+        vgScore += earned;
+        vgLog.push(`C${i}:${raw || "-"}(${ok ? "✓" : "✗"})`);
+        review.push({ num: "Câu " + i, user: raw || "(Bỏ trống)", key: spec.label, ok, earned, max: spec.pts });
+      }
+
+      // Phần III: Đọc tự chấm (12đ)
+      checkExact("q32_1", "Câu 32.1", "read");
+      checkExact("q32_2", "Câu 32.2", "read");
+      checkExact("q32_3", "Câu 32.3", "read");
+      checkExact("q34_1", "Câu 34.1", "read");
+      checkExact("q34_2", "Câu 34.2", "read");
+      checkExact("q36",   "Câu 36",   "read");
+
+      const totalAuto = Number((listenScore + vgScore + readAutoScore).toFixed(1));
+      return {
+        totalAuto,
+        listenScore: Number(listenScore.toFixed(1)),
+        vgScore: Number(vgScore.toFixed(1)),
+        readAutoScore: Number(readAutoScore.toFixed(1)),
+        review,
+        listeningDetail: listenLog.join(" | "),
+        vocabGrammarDetail: vgLog.join(" | "),
+        readingAutoDetail: readLog.join(" | ")
+      };
+    }
+
+    /* =========================================================================
+       NỘP BÀI & ĐỒNG BỘ GOOGLE SHEET
+       ========================================================================= */
+    function openSubmitModal() {
+      const stats = getCompletionStats();
+      const names = ["I. Nghe hiểu", "II. Từ vựng & NP", "III. Đọc hiểu", "IV. Dịch 2 chiều", "V. Viết"];
+      let html = "";
+      stats.perSec.forEach((s, idx) => {
+        const color = s.done === s.total ? "var(--success)" : "#B45309";
+        html += `<div><span>${names[idx]}</span><strong style="color:${color}">${s.done} / ${s.total} câu</strong></div>`;
+      });
+      html += `<div style="border-top:1px solid var(--border); margin-top:6px; padding-top:8px;"><span><strong>Tổng số câu đã làm</strong></span><strong>${stats.answered} / ${stats.total} câu</strong></div>`;
+      document.getElementById("modalSummary").innerHTML = html;
+      document.getElementById("submitModal").classList.remove("hidden");
+    }
+
+    function closeSubmitModal() {
+      document.getElementById("submitModal").classList.add("hidden");
+    }
+
+    function submitExam(isAutoTimeout) {
+      closeSubmitModal();
+      stopAllAudio();
+      if (timerInterval) clearInterval(timerInterval);
+
+      state.submitted = true;
+      const elapsedSec = Math.max(1, (EXAM_CONFIG.DURATION_MINUTES * 60) - state.remainingSeconds);
+      const durationText = `${Math.floor(elapsedSec / 60)} phút ${elapsedSec % 60} giây` + (isAutoTimeout ? " (Hết giờ)" : "");
+
+      const graded = gradeExam();
+      const a = state.answers;
+
+      const readingEssay = [
+        `[Câu 33.1] ${(a.q33_1 || "").trim() || "(Bỏ trống)"}`,
+        `[Câu 33.2] ${(a.q33_2 || "").trim() || "(Bỏ trống)"}`,
+        `[Câu 35.1] ${(a.q35_1 || "").trim() || "(Bỏ trống)"}`,
+        `[Câu 35.2] ${(a.q35_2 || "").trim() || "(Bỏ trống)"}`
+      ].join("\n");
+
+      const translationKrVi = [
+        `[Câu 37] ${(a.q37 || "").trim() || "(Bỏ trống)"}`,
+        `[Câu 38] ${(a.q38 || "").trim() || "(Bỏ trống)"}`,
+        `[Câu 39] ${(a.q39 || "").trim() || "(Bỏ trống)"}`
+      ].join("\n");
+
+      const translationViKr = [
+        `[Câu 40] ${(a.q40 || "").trim() || "(Bỏ trống)"}`,
+        `[Câu 41] ${(a.q41 || "").trim() || "(Bỏ trống)"}`,
+        `[Câu 42] ${(a.q42 || "").trim() || "(Bỏ trống)"}`
+      ].join("\n");
+
+      lastPayload = {
+        submissionId: state.submissionId,
+        fullName: state.student.fullName,
+        phone: state.student.phone,
+        classCode: state.student.classCode,
+        email: state.student.email,
+        durationText,
+        autoScore: graded.totalAuto,
+        listeningScore: graded.listenScore,
+        vocabGrammarScore: graded.vgScore,
+        readingAutoScore: graded.readAutoScore,
+        listeningDetail: graded.listeningDetail,
+        vocabGrammarDetail: graded.vocabGrammarDetail,
+        readingAutoDetail: graded.readingAutoDetail,
+        readingEssay,
+        translationKrVi,
+        translationViKr,
+        writingEssay: (a.q43 || "").trim() || "(Bỏ trống)"
+      };
+
+      localStorage.removeItem(STORAGE_KEY);
+      renderResultScreen(graded, durationText);
+      sendToGoogleSheet(lastPayload);
+    }
+
+    function renderResultScreen(graded, durationText) {
+      document.getElementById("examTopbar").classList.add("hidden");
+      document.getElementById("sectionTabsWrap").classList.add("hidden");
+      document.getElementById("screenExam").classList.add("hidden");
+      document.getElementById("screenResult").classList.remove("hidden");
+
+      document.getElementById("resAutoScore").textContent = graded.totalAuto;
+      document.getElementById("resStudentLine").textContent =
+        `${state.student.fullName} • SĐT: ${state.student.phone} • Mã bài: ${state.submissionId} • Thời gian: ${durationText}`;
+
+      document.getElementById("bdListen").textContent = `${graded.listenScore} / 20`;
+      document.getElementById("bdVG").textContent = `${graded.vgScore} / 25`;
+      document.getElementById("bdRead").textContent = `${graded.readAutoScore} / 12`;
+
+      // Animate SVG score circle
+      const circumference = 326.7;
+      const pct = Math.max(0, Math.min(1, graded.totalAuto / 57));
+      setTimeout(() => {
+        document.getElementById("scoreRingCircle").style.strokeDashoffset = (circumference * (1 - pct)).toFixed(1);
+      }, 120);
+
+      // Detailed review table
+      if (EXAM_CONFIG.SHOW_REVIEW_AFTER_SUBMIT) {
+        const reviewSec = document.getElementById("reviewSection");
+        const list = document.getElementById("reviewList");
+        reviewSec.classList.remove("hidden");
+        let rows = `<div class="review-row head"><div>Câu</div><div>Bạn chọn / điền</div><div>Đáp án chuẩn</div><div style="text-align:right">Điểm</div></div>`;
+        graded.review.forEach(item => {
+          rows += `
+            <div class="review-row ${item.ok ? "is-ok" : "is-wrong"}">
+              <div><strong>${item.num}</strong></div>
+              <div class="kr">${escapeHTML(item.user)}</div>
+              <div class="rev-key kr">${escapeHTML(item.key)}</div>
+              <div class="${item.ok ? "badge-ok" : "badge-no"}">${item.earned}/${item.max}</div>
+            </div>`;
+        });
+        list.innerHTML = rows;
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      notifyParentResize();
+    }
+
+    async function sendToGoogleSheet(payload) {
+      const banner = document.getElementById("syncBanner");
+      const retryWrap = document.getElementById("retrySyncWrap");
+      retryWrap.classList.add("hidden");
+
+      const url = (EXAM_CONFIG.GOOGLE_SCRIPT_URL || "").trim();
+      if (!url) {
+        banner.className = "sync-banner demo";
+        banner.textContent = "ℹ Chế độ xem thử (Chưa gắn link Google Apps Script trong EXAM_CONFIG)";
+        return;
+      }
+
+      banner.className = "sync-banner saving";
+      banner.textContent = "⏳ Đang gửi kết quả về Google Sheet Trung tâm Yena...";
+
+      try {
+        // Dùng text/plain + no-cors để tương thích 100% với Google Apps Script Web App & LadiPage iframe
+        await fetch(url, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        });
+        banner.className = "sync-banner ok";
+        banner.textContent = "✓ Đã lưu điểm và bài làm về Google Sheet thành công!";
+      } catch (err) {
+        banner.className = "sync-banner err";
+        banner.textContent = "⚠ Lỗi kết nối mạng khi gửi kết quả. Vui lòng bấm Gửi lại.";
+        retryWrap.classList.remove("hidden");
+      }
+    }
+
+    function retrySyncToSheet() {
+      if (lastPayload) sendToGoogleSheet(lastPayload);
+    }
+
+    function startFreshAttempt() {
+      localStorage.removeItem(STORAGE_KEY);
+      window.location.reload();
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    /* =========================================================================
+       TỰ ĐỘNG CO GIÃN CHIỀU CAO KHI NHÚNG IFRAME VÀO LADIPAGE
+       ========================================================================= */
+    function notifyParentResize() {
+      if (window.parent === window) return;
+      try {
+        const h = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+        window.parent.postMessage({ type: "yena-snu1b-resize", height: h + 24 }, "*");
+      } catch (e) {}
+    }
+
+    function setupIframeAutoResize() {
+      if (typeof ResizeObserver !== "undefined") {
+        const ro = new ResizeObserver(() => notifyParentResize());
+        ro.observe(document.body);
+      }
+      window.addEventListener("load", notifyParentResize);
+    }
+  </script>
+</body>
+</html>
